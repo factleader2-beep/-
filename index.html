@@ -21,6 +21,56 @@
 .live-sources p{margin:7px 0 0;line-height:1.6;overflow-wrap:anywhere}
 .live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#b4bec9;margin-right:7px}
 .live-dot.ok{background:#0ca87f}.live-dot.partial{background:#daa13c}
+
+/* Data-first editorial lead board: only verified, comparable API observations. */
+.data-watch{margin:19px 0 22px;padding:21px 22px 23px;border-radius:16px;background:linear-gradient(135deg,#e9f8f3,#f5fafc 62%,#ffffff);border:1px solid #d2eade;box-shadow:0 7px 25px rgba(11,77,65,.035)}
+.data-watch-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 14px}
+.data-watch-kicker{font-size:10px;letter-spacing:1.65px;font-weight:850;color:#05765f;margin-bottom:6px}
+.data-watch-top h2{font-size:20px;margin:0;letter-spacing:-.7px;color:#173646}
+.data-watch-top p{font-size:12px;color:#67817d;margin:7px 0 0;line-height:1.6}
+.data-watch-chip{font-size:11px;border:1px solid #a8ddce;border-radius:999px;color:#08765f;background:#f5fffa;font-weight:800;padding:7px 11px;white-space:nowrap}
+.data-lead-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.data-lead{background:#fff;border:1px solid #dae9e5;border-radius:13px;padding:19px 19px 17px;box-shadow:0 5px 14px rgba(30,77,68,.035);display:flex;flex-direction:column;min-width:0}
+.data-lead-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:9px}
+.data-lead-index{font-size:10px;font-weight:800;color:#287c6d;letter-spacing:1.1px}
+.data-lead-badge{color:#86621e;background:#fff5dd;font-size:10px;font-weight:800;padding:5px 8px;border-radius:6px;white-space:nowrap}
+.data-lead h3{font-size:17px;line-height:1.47;letter-spacing:-.5px;margin:4px 0 14px;color:#1c3142}
+.data-lead-metric{display:flex;align-items:baseline;gap:10px;padding:12px 14px;background:#f4f8fa;border-radius:9px;margin-bottom:14px;flex-wrap:wrap}
+.data-lead-metric strong{font-size:25px;letter-spacing:-1px;color:#0c6b5b;font-variant-numeric:tabular-nums}
+.data-lead-metric span{font-size:11px;color:#6b7e8c}
+.data-lead-meta{font-size:11px;color:#607a85;line-height:1.65;overflow-wrap:anywhere;margin-bottom:12px}
+.data-lead-check{font-size:12px;line-height:1.7;color:#415c60;background:#f5fbf9;border-left:3px solid #63b5a0;padding:9px 11px;margin-bottom:13px}
+.data-lead-check b{color:#195f53}
+.data-lead-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:auto}
+.data-lead-actions a,.data-lead-actions button{border:1px solid #d2e4de;border-radius:7px;background:#fff;padding:8px 10px;font-size:11px;font-weight:800;color:#146d5d}
+.data-lead-actions button{background:#e8f6f1;border-color:#c3e5d8}
+.data-lead-foot{font-size:10px;line-height:1.5;color:#7d9197;margin:13px 2px 0}
+.data-watch-empty{background:white;padding:20px 21px;border:1px dashed #bfdbd0;border-radius:12px;color:#516e74;line-height:1.7}
+.data-watch-empty b{display:block;font-size:13px;color:#1f4f49}
+.data-watch-empty span{font-size:12px}
+@media(max-width:870px){.data-lead-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.data-watch{padding:17px 14px}.data-watch-top{align-items:flex-start;flex-direction:column;gap:9px}.data-watch-top h2{font-size:18px}.data-lead{padding:15px}.data-lead h3{font-size:16px}}
+
+/* Morning briefing: compact editorial recommendations, source visible by default. */
+.morning-copy-help{font-size:12px;color:#6a7e88;line-height:1.6;margin:10px 0 15px}
+.morning-lead-stack{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.morning-lead{background:#fff;border:1px solid #e0e9eb;border-radius:13px;padding:18px;min-width:0}
+.morning-lead-top{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:10px}
+.morning-lead-top .rank{font-size:11px;color:#0b826d;font-weight:850}
+.morning-lead-top .source{font-size:11px;color:#566d7d}
+.morning-lead h3{font-size:17px;line-height:1.45;margin:0 0 12px;color:#173245;letter-spacing:-.35px}
+.morning-lead p{font-size:12px;line-height:1.65;color:#617786;min-height:38px;margin:0 0 12px}
+.morning-lead .byline{font-size:11px;color:#667b87;line-height:1.6;margin-bottom:12px}
+.morning-lead .byline b{color:#245b60}
+.morning-lead a{font-size:12px;color:#087b67;font-weight:800;text-decoration:underline;text-decoration-color:#9dd7cb;text-underline-offset:3px}
+.morning-reporter-view{background:#fafcfc;border:1px solid #d9e5e6;border-radius:13px;padding:18px 20px;white-space:pre-wrap;line-height:1.8;font-size:12px;color:#243f4d;overflow-wrap:anywhere;max-height:360px;overflow-y:auto}
+.morning-reporter-view .subline{color:#69818e}
+.morning-verified{font-size:11px;color:#957132;background:#fff8e8;border-radius:8px;padding:9px 12px;margin:13px 0}
+@media(max-width:840px){.morning-lead-stack{grid-template-columns:1fr}}
+.global-watch{border:1px solid #d9e9e6;background:#f6fbfa;border-radius:15px;padding:21px 24px;margin:20px 0}
+.global-watch-header{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:14px}.global-watch-header h2{font-size:18px;color:#123c4b;margin:5px 0}.global-watch-header p{margin:5px 0;font-size:12px;color:#647c87;line-height:1.65}.global-watch-kicker{font-size:10px;font-weight:850;letter-spacing:1.4px;color:#0e8971}
+.global-watch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.global-watch-card{background:#fff;border:1px solid #dde8e8;border-radius:12px;padding:16px 18px;min-width:0}.global-watch-card h3{font-size:14px;margin:11px 0;line-height:1.55;color:#173348}.global-watch-card h3 a:hover{text-decoration:underline}.global-watch-meta{font-size:11px;color:#6c8493;line-height:1.65}.global-watch-card .tag{font-size:10px}.global-watch-card .action-line{margin-top:12px;font-size:11px;color:#0f7867}.global-empty{background:#fff;border-radius:10px;padding:18px;color:#6c8493;font-size:12px;line-height:1.7}.global-watch-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}.global-watch-links a{font-size:11px;color:#087c68;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:850px){.global-watch-grid{grid-template-columns:1fr}.global-watch-header{display:block}}
 </style>
 </head>
 <body>
@@ -49,6 +99,7 @@
       <button class="nav-btn" data-view="morning"><span class="nav-ico">◷</span><span>오전 8시 보고</span></button>
       <button class="nav-btn" data-view="retail"><span class="nav-ico">▤</span><span>네이버 유통 뉴스</span></button>
       <button class="nav-btn" data-view="exclusive"><span class="nav-ico">★</span><span>주요 단독기사</span></button>
+      <button class="nav-btn" data-view="global"><span class="nav-ico">↗</span><span>글로벌·해외 진출</span></button>
       <button class="nav-btn" data-view="statistics"><span class="nav-ico">▥</span><span>무역·공공통계</span></button>
       <button class="nav-btn" data-view="schedule"><span class="nav-ico">▤</span><span>보도계획·일정</span></button>
       <button class="nav-btn" data-view="pitches"><span class="nav-ico">◇</span><span>기사 발제 보드</span></button>
@@ -91,7 +142,7 @@
     { id:'17-20', start:17, end:20, label:'17:00—20:00' },
     { id:'20-24', start:20, end:24, label:'20:00—24:00' }
   ];
-  const nameByView = {overview:'오늘의 데스크',news:'뉴스 모니터링',morning:'오전 8시 보고',retail:'네이버 유통 뉴스',exclusive:'주요 단독기사',statistics:'무역·공공통계',schedule:'보도계획·일정',pitches:'기사 발제 보드',keywords:'모니터링 키워드',team:'팀원·권한'};
+  const nameByView = {overview:'오늘의 데스크',news:'뉴스 모니터링',morning:'오전 8시 보고',retail:'네이버 유통 뉴스',exclusive:'주요 단독기사',global:'글로벌·해외 진출',statistics:'무역·공공통계',schedule:'보도계획·일정',pitches:'기사 발제 보드',keywords:'모니터링 키워드',team:'팀원·권한'};
   const statuses = ['후보','취재 중','작성 중','출고 완료'];
   const seedKeywords = [
     ['식품','CJ제일제당'],['식품','농심'],['식품','오뚜기'],['식품','삼양식품'],['식품','오리온'],['식품','롯데웰푸드'],['식품','풀무원'],['식품','동원F&B'],['식품','대상'],
@@ -102,7 +153,7 @@
     ['트렌드','외식물가'],['트렌드','식품가격'],['트렌드','가맹점'],['트렌드','가격 인상'],['트렌드','가격 인하'],['트렌드','개인정보 유출'],['트렌드','식품 리콜'],['트렌드','PB상품'],['트렌드','K푸드'],['트렌드','K뷰티']
   ];
   let sb=null, currentUser=null, membership=null, view='overview', windowId='all', search='', dateFilter=todayKst(), refreshTimer=null;
-  let publicSnapshot={generated_at:null, items:[],statistics:[],source_status:{},morning:{}}, feedPollTimer=null;
+  let publicSnapshot={generated_at:null, items:[],statistics:[],source_status:{},morning:{},global_watch:[]}, feedPollTimer=null;
   let data = {news:[], schedules:[], pitches:[], keywords:[], members:[], sync:[]};
   const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (ch) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   const newId = () => typeof crypto !== 'undefined' && crypto.randomUUID ? crypto.randomUUID() : `d${Date.now()}${Math.floor(Math.random()*100000)}`;
@@ -160,24 +211,164 @@
   function render(){
     el('today-text').textContent=new Date().toLocaleDateString('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'long',day:'numeric',weekday:'short'});
     el('nav-news-count').textContent=todayNews().length;
-    el('mode-pill').textContent=DEMO?'DEMO':'TEAM LIVE';
+    el('mode-pill').textContent=DEMO?(publicSnapshot.source_status?.naver_search?.status==='ok'?'NEWS LIVE · BOARD DEMO':'BOARD DEMO'):'TEAM LIVE';
     el('mode-pill').style.background=DEMO?'#eaf2fc':'#e3f5e9';
     el('mode-pill').style.color=DEMO?'#3c72b2':'#13795d';
-    el('side-mode').textContent=DEMO?'체험 모드':'공동 데스크 연결';
-    const last=data.sync[0];el('side-last-sync').textContent=DEMO?'샘플 데이터 · 실제 뉴스 아님':last?.finished_at?`최근 수집 ${niceDate(last.finished_at)} ${hhmmKst(last.finished_at)}`:'첫 수집 대기 중';
+    el('side-mode').textContent=DEMO?(publicSnapshot.source_status?.naver_search?.status==='ok'?'뉴스 수집 · 내부보드 체험':'내부보드 체험'):'공동 데스크 연결';
+    const last=data.sync[0];el('side-last-sync').textContent=DEMO?(publicSnapshot.generated_at?`공개 데이터 ${dayKst(publicSnapshot.generated_at)} ${hhmmKst(publicSnapshot.generated_at)} 수집`:'공개 뉴스/통계 수집 대기'):last?.finished_at?`최근 수집 ${niceDate(last.finished_at)} ${hhmmKst(last.finished_at)}`:'첫 수집 대기 중';
     el('current-user').textContent=DEMO?'체험 계정':(membership?.display_name||currentUser?.email||'팀원');
     el('logout-btn').classList.toggle('hidden',DEMO);
     const main=el('main-content');
-    main.innerHTML=({overview:overviewHTML,news:newsHTML,morning:morningHTML,retail:retailHTML,exclusive:exclusiveHTML,statistics:statisticsHTML,schedule:scheduleHTML,pitches:pitchesHTML,keywords:keywordsHTML,team:teamHTML}[view]||overviewHTML)();
+    main.innerHTML=({overview:overviewHTML,news:newsHTML,morning:morningHTML,retail:retailHTML,exclusive:exclusiveHTML,global:globalHTML,statistics:statisticsHTML,schedule:scheduleHTML,pitches:pitchesHTML,keywords:keywordsHTML,team:teamHTML}[view]||overviewHTML)();
   }
-  function demoNotice(){return DEMO?'<div class="note-banner">⚠ <b>체험용 샘플 데이터입니다.</b> 기사와 일정은 실제 정보가 아닙니다. 입력 내용은 이 브라우저에만 저장되며, 팀원에게 공유되지 않습니다. 공동 운영은 Supabase 연결 후 가능합니다.</div>':'';}
+  function demoNotice(){if(!DEMO)return '';const connected=Object.values(publicSnapshot.source_status||{}).some(x=>['ok','partial'].includes(x?.status));return connected?'<div class="note-banner">ℹ <b>공개 뉴스·공공통계는 자동 수집 자료입니다.</b> 내부 보도계획·발제 보드·팀원 계정만 체험 데이터이며 다른 사람과 공유되지 않습니다.</div>':'<div class="note-banner">⚠ <b>내부 취재 관리 기능은 체험용입니다.</b> 실제 뉴스·공공통계는 연동 상태를 확인하세요. 발제·일정 샘플은 이 브라우저에만 저장됩니다.</div>';}
   function sectionHead(title,desc,buttons=''){return `<div class="page-title"><div><h1>${title}</h1><p>${desc}</p></div><div class="actions">${buttons}</div></div>`;}
+  // Homepage data watch: observations are drawn only from the public
+  // customs/KAMIS statistics feed. No fabricated figures or causal claims.
+  function pctValue(v){
+    const m=String(v||'').trim().match(/^([+-]?\d+(?:\.\d+)?)%$/);
+    if(!m)return null;
+    const n=Number(m[1]);return Number.isFinite(n)?n:null;
+  }
+  function statsPeriodDate(raw){
+    const s=String(raw||'').trim();
+    const m=s.match(/^(20\d{2})[-/.]?(\d{2})(?:[-/.]?(\d{2}))?/);
+    if(!m)return null;
+    const year=Number(m[1]),month=Number(m[2]),day=Number(m[3]||'01');
+    const d=new Date(Date.UTC(year,month-1,day));
+    if(d.getUTCFullYear()!==year||d.getUTCMonth()!==month-1||d.getUTCDate()!==day)return null;
+    return d;
+  }
+  function candidateStatRows(){
+    const ts=new Date(publicSnapshot.generated_at||0).getTime();
+    if(!Number.isFinite(ts)||ts===0||Date.now()-ts>48*3600*1000||Date.now()-ts< -3600*1000)return [];
+    return (publicSnapshot.statistics||[]).map(x=>{
+      const change=pctValue(x.change);
+      const isCustoms=x.provider==='관세청' && x.category==='무역통계';
+      const isKamis=x.provider==='aT KAMIS' && x.category==='가격동향';
+      const p=statsPeriodDate(x.period), c=statsPeriodDate(x.comparison_period);
+      const ago=p?(Date.now()-p.getTime())/86400000:Infinity;
+      if(!isCustoms&&!isKamis || change===null || !x.reference_url || !safeUrl(x.reference_url) || !x.raw_value && x.raw_value!==0 || !x.unit || !x.method || !c || !p)return null;
+      if(isCustoms && (!/\(HS \d{4}\)/.test(x.label||'')||!/^https:\/\/(?:www\.)?data\.go\.kr\//.test(x.reference_url)||ago<0||ago>115||Math.abs(change)<15))return null;
+      if(isKamis && (!/^https:\/\/(?:www\.)?kamis\.or\.kr\//.test(x.reference_url)||/미상|불명/.test(x.label+' '+x.unit)||ago<0||ago>12||Math.abs(change)<20))return null;
+      const group=isCustoms?'export':'price';
+      let score=Math.min(Math.abs(change),100)+(isCustoms?12:8)+(isKamis&&pctValue(x.normal_year_change)!==null?8:0);
+      score-=Math.max(0,ago-(isCustoms?40:3))*.15;
+      return {...x,_rate:change,_score:score,_group:group};
+    }).filter(Boolean).sort((a,b)=>b._score-a._score);
+  }
+  function dataLeads(){
+    const rows=candidateStatRows(), chosen=[], seen=new Set();
+    for(const x of rows){
+      if(chosen.length===2)break;
+      if(!seen.has(x._group)){chosen.push(x);seen.add(x._group);}
+    }
+    for(const x of rows){
+      if(chosen.length===2)break;
+      if(!chosen.includes(x))chosen.push(x);
+    }
+    return chosen;
+  }
+  function insightText(x){
+    const rise=x._rate>=0, n=x.label.replace(/\s*\(HS \d{4}\)/,'').replace(/\s+/g,' ').trim();
+    const mag=Math.abs(x._rate).toFixed(1);
+    if(x._group==='export'){
+      const title=`${n} 수출 ${mag}% ${rise?'증가':'감소'}…무슨 변화가 있었나`;
+      return {title,metric:`${x.change}`,desc:`${x.period} 수출액 ${x.value} ${x.unit} · 전년 동월 ${x.comparison_period} 대비`,
+        angle:'품목별 수출 증가·감소를 이끈 주요 국가와 제품, 기업별 실적을 추가 확인. HS 품목군 전체를 산업 전체로 확대 해석하지 않기.',
+        report:`▶(취재)${title}\n=관세청 품목별 수출입실적에 따르면 ${x.period} ${x.label} 수출액은 ${x.value} ${x.unit}으로, 비교시점 ${x.comparison_period} 대비 ${x.change} 변동.\n=동일 HS 코드·월간 수출 FOB 기준. 실제 품목별·국가별 변화 및 업계 반응 취재 필요.\n=원자료: ${x.reference_url}`};
+    }
+    const title=`${n} 가격 ${mag}% ${rise?'상승':'하락'}…산지·유통에 무슨 일?`;
+    return {title,metric:`${x.change}`,desc:`${x.period} ${x.value} ${x.unit} · 비교시점 ${x.comparison_period} 대비`,
+      angle:'산지 출하량·기상·수급 변동과 도매/소매 단계 차이를 취재. KAMIS 조사 가격이 실제 소비자 판매가격에 반영됐는지 별도 확인.',
+      report:`▶(취재)${title}\n=aT KAMIS ${x.method} 자료에 따르면 ${x.period} 가격은 ${x.value} ${x.unit}으로 비교시점 ${x.comparison_period} 대비 ${x.change} 변동.\n=동일 품종·등급·단위에서 비교된 조사 가격으로 유통 단계별 전이 여부 취재 필요.\n=원자료: ${x.reference_url}`};
+  }
+  function numericNewsLeads(){
+    const now=Date.now();
+    return publicItems().filter(n=>{
+      const ts=Date.parse(n.published_at||'');
+      return Number.isFinite(ts)&&ts<=now+300000&&now-ts<=72*3600000
+        && /\d+(?:[.,]\d+)?\s*(?:%|억|조|만개|만명|배|원)|전년 동기 대비|증가율|감소율/.test(n.title||'')
+        && editorialScore(n)>=9;
+    }).sort((a,b)=>editorialScore(b)-editorialScore(a)||new Date(b.published_at)-new Date(a.published_at)).slice(0,2);
+  }
+  function dataWatchHTML(){
+    const rows=dataLeads();
+    const generated=publicSnapshot.generated_at;
+    const official=rows.map((x,i)=>{
+      const lead=insightText(x);
+      return `<article class="data-lead"><div class="data-lead-head"><span class="data-lead-index">DATA LEAD 0${i+1} · ${x._group==='export'?'무역통계':'농수산물 가격'}</span><span class="data-lead-badge">공식 API 수치 · 취재 제안</span></div><h3>${esc(lead.title)}</h3><div class="data-lead-metric"><strong>${esc(lead.metric)}</strong><span>전년 동기 대비 · ${esc(x.period)}</span></div><div class="data-lead-meta"><b>${esc(x.provider)}</b> · ${esc(lead.desc)}<br>${esc(x.provisional||'조사 기준 확인 필요')}</div><div class="data-lead-check"><b>확인할 야마</b> ${esc(lead.angle)}</div><div class="data-lead-actions"><a href="${esc(safeUrl(x.reference_url))}" target="_blank" rel="noopener noreferrer">공식 원자료 ↗</a><button data-desk-action="copyDataLead" data-insight-id="${esc(x.id)}">오전 보고문 복사</button></div></article>`;
+    });
+    // Until public statistics keys are connected, fill up to two slots with
+    // clearly attributed media reports, NEVER mislabeling them official data.
+    const news = rows.length>=2?[]:numericNewsLeads().slice(0,2-rows.length);
+    const newsCards2=news.map((n,i)=>{
+      const idx=rows.length+i+1;
+      return `<article class="data-lead"><div class="data-lead-head"><span class="data-lead-index">DATA LEAD 0${idx} · 기사 속 수치</span><span class="data-lead-badge">언론 보도 · 원자료 미검증</span></div><h3>${esc(n.title)}</h3><div class="data-lead-meta"><b>${esc(pressName(n))}</b> · ${esc(formatPub(n))}<br>${esc(clippedSummary(n)||'원문 내용 추가 확인')}</div><div class="data-lead-check"><b>확인할 야마</b> ${esc(reportingAngle(n))}</div><div class="data-lead-actions"><a href="${esc(safeUrl(n.url||n.original_url))}" target="_blank" rel="noopener noreferrer">${esc(pressName(n))} 기사 보기 ↗</a></div></article>`;
+    });
+    const count=official.length+newsCards2.length;
+    const cs=publicSnapshot.source_status?.customs?.status||'미연결',ks=publicSnapshot.source_status?.kamis?.status||'미연결';
+    const hint=!count?`<div class="data-watch-empty"><b>현재 표시할 새 데이터 발제는 없습니다.</b><span>관세청 ${esc(cs)} · KAMIS ${esc(ks)}. 공식 통계가 연동되지 않은 경우 최근 기사 속 수치도 별도로 확인하되 보도자료·언론 숫자를 공식 통계인 것처럼 표시하지 않습니다.</span></div>`:'';
+    return `<section class="data-watch" aria-label="오늘의 공개 통계 발제 후보"><div class="data-watch-top"><div><div class="data-watch-kicker">DATA SIGNAL · 취재 제안</div><h2>오늘의 숫자·데이터 발제 <span style="color:#087c68">${count}건</span></h2><p>무역통계·식품 물가의 눈에 띄는 수치, 미연결 시 언론 보도 속 숫자까지 최대 2건을 한눈에 정리</p></div><span class="data-watch-chip">${generated?`마지막 수집 ${esc(dayKst(generated))} ${esc(hhmmKst(generated))}`:'원자료 수집 대기'}</span></div>${count?`<div class="data-lead-grid">${official.join('')+newsCards2.join('')}</div>`:hint}<p class="data-lead-foot">※ 공식 API 수치와 언론 기사 수치를 명확히 구분합니다. 관세청 HS 수출 전년비 ±15% 이상 / KAMIS 동일 품종·등급·단위 가격 ±20% 이상 선별. 인과관계와 산업 전체 실적은 자동 추정하지 않으며 언론 보도 수치는 취재·원자료 검증 전 인용하지 마세요.</p></section>`;
+  }
+  function copyDataLead(id){
+    const x=dataLeads().find(y=>y.id===id);
+    if(!x){toast('현재 확인 가능한 데이터 발제가 없습니다.');return;}
+    const txt=insightText(x).report;
+    if(navigator.clipboard?.writeText){navigator.clipboard.writeText(txt).then(()=>toast('오전 보고체 원고를 복사했습니다.')).catch(()=>toast('브라우저 복사 권한이 필요합니다.'));return;}
+    const area=document.createElement('textarea');area.value=txt;document.body.appendChild(area);area.select();const ok=document.execCommand('copy');area.remove();toast(ok?'오전 보고체 원고를 복사했습니다.':'복사에 실패했습니다.');
+  }
+
+  function globalItems(){
+    const list=Array.isArray(publicSnapshot.global_watch)?publicSnapshot.global_watch:[];
+    const fallback=publicItems().filter(x=>['우리기업_해외','해외기업_한국','글로벌_유통'].includes(x.cross_border));
+    const seen=new Set();
+    return [...list,...fallback].filter(x=>{
+      if(!x||!safeUrl(x.url)||!x.title||!x.published_at)return false;
+      const key=(x.title||'').replace(/[^a-z0-9가-힣]/gi,'').toLowerCase().slice(0,44);
+      if(seen.has(key))return false;
+      seen.add(key);return true;
+    }).sort((a,b)=>(Number(b.relevance_score||0)-Number(a.relevance_score||0))||new Date(b.published_at)-new Date(a.published_at));
+  }
+  function globalLabel(group){return ({'우리기업_해외':'우리 기업 해외 움직임','해외기업_한국':'해외 기업 한국 움직임','글로벌_유통':'미국·세계 유통·소비'})[group]||'국제 소비시장';}
+  function selectedGlobal(max=4){
+    const items=globalItems(); const picked=[];
+    for(const group of ['우리기업_해외','해외기업_한국','글로벌_유통']){
+      const x=items.find(n=>n.cross_border===group&&!picked.includes(n));
+      if(x)picked.push(x);
+    }
+    for(const x of items){if(picked.length>=max)break;if(!picked.includes(x))picked.push(x);}
+    return picked.slice(0,max);
+  }
+  function globalCard(n){
+    const type=globalLabel(n.cross_border),u=safeUrl(n.url);
+    const hint=n.aggregator==='Google 뉴스 RSS'?'구글 뉴스 중계 링크 · 보도 원문 확인 필요':'네이버 검색 링크 · 원문 확인 필요';
+    const time=n.published_at?`${dayKst(n.published_at)} ${hhmmKst(n.published_at)} KST`:'보도시각 확인 필요';
+    const angle=n.cross_border==='우리기업_해외'?'현지 공시·실적·출점/생산 데이터 추가 확인':n.cross_border==='해외기업_한국'?'본사 발표와 국내법인·공정위·채용·출점 여부 교차 확인':'미국 공식 소비통계와 주요 업체 실적 비교';
+    return `<article class="global-watch-card"><span class="tag ${n.cross_border==='우리기업_해외'?'green':'blue'}">${esc(type)}</span><h3><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a></h3><div class="global-watch-meta">${esc(pressName(n))} · ${esc(time)}<br>${esc(hint)}</div><div class="action-line">▶ 취재 확인: ${esc(angle)}</div></article>`;
+  }
+  function globalWatchHTML(compact=true){
+    const rows=selectedGlobal(compact?3:4);
+    const st=publicSnapshot.source_status?.global_rss||{};
+    return `<section class="global-watch"><div class="global-watch-header"><div><div class="global-watch-kicker">CROSS-BORDER WATCH · EARLY SIGNAL</div><h2>국내기업의 해외 움직임 · 해외기업의 한국 진출</h2><p>국내 보도 전 해외 언론·현지 시장 뉴스에서 먼저 찾는 후보. 세계 유통·식품·소비 변화도 함께 확인합니다.</p></div><button class="secondary" data-action="goto" data-view="global">해외 동향 전체 →</button></div>${rows.length?`<div class="global-watch-grid">${rows.map(globalCard).join('')}</div>`:`<div class="global-empty"><b>아직 조건에 맞는 해외 취재 후보가 없습니다.</b><br>RSS 상태: ${esc(st.status||'수집 대기')}. 국내 브랜드명이나 해외 진출 키워드가 제목에서 확인된 기사만 표시하므로 억지로 빈칸을 채우지 않습니다.</div>`}<div class="global-watch-links"><a href="https://www.census.gov/retail/sales.html" target="_blank" rel="noopener noreferrer">미국 소매판매(Census) ↗</a><a href="https://www.fas.usda.gov/data" target="_blank" rel="noopener noreferrer">미 농무부 해외 식품시장 자료(FAS) ↗</a><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer">미 SEC 기업 공시 ↗</a><a href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts" target="_blank" rel="noopener noreferrer">미 FDA 식품 리콜 ↗</a></div><div class="stats-footnote" style="padding:13px 0 0">기사 제목/매체/시각 기반 1차 선별입니다. 구글 RSS는 중계 URL을 제공할 수 있으며 발표·계약·투자 사실은 현지 원문과 회사 발표로 검증해야 합니다. 자동 번역·추측 기사 문장은 생성하지 않습니다.</div></section>`;
+  }
+  function globalHTML(){
+    const all=globalItems(),groups=['우리기업_해외','해외기업_한국','글로벌_유통'];
+    return `${demoNotice()}${sectionHead('해외 움직임 · 글로벌 유통','한국 기업의 해외 사업과 외국 기업의 국내 전략을 최우선 감시합니다. 미국 소비·식품·리테일 뉴스 포함.',publicControls())}
+      ${updateNotice()}${globalWatchHTML(false)}${groups.map(g=>{
+        const rows=all.filter(x=>x.cross_border===g).slice(0,15);
+        return `<section class="panel section-gap"><div class="panel-head"><div><h2>${esc(globalLabel(g))}</h2><small>영문·국문 공개 뉴스 통합 검색 · 최신 기사 후보 ${rows.length}건</small></div></div>${rows.length?newsCards(rows,'조건에 맞는 기사가 없습니다.'):'<div class="empty">아직 교차 검증할 후보가 없습니다. 제목에 기업명·국가·사업 변화가 확인된 기사만 표시합니다.</div>'}</section>`;
+      }).join('')}`;
+  }
+
   function overviewHTML(){
     const ns=todayNews(),sch=todaysSchedules(),pending=data.pitches.filter(x=>x.status!=='출고 완료');
     const viewNews=ns.slice(0,5).map(n=>`<div class="news-row"><span class="news-time">${hhmmKst(n.published_at)}</span><div class="news-main">${newsTitle(n)}<div class="news-detail">${esc(n.source||'매체 확인 필요')} <span>·</span> ${esc((n.matched_keywords||[]).slice(0,2).join(' · '))}</div></div>${priorityBadge(flagForNews(n))}</div>`).join('') || emptyHTML('오늘 수집된 기사가 없습니다.','API 연동 상태와 수집 실행 기록을 확인하세요.');
     const viewSchedule=sch.slice(0,6).map(s=>`<div class="schedule-row"><span class="sched-time">${esc(s.scheduled_time?.slice(0,5)||'미정')}</span><div class="sched-content"><b>${esc(s.title)}</b><small>${esc(s.agency)} · ${esc(s.owner_label||'담당 미정')}${s.embargo_date?' · 🔒 엠바고':''}</small></div><span class="sched-type">${esc(s.kind)}</span></div>`).join('') || emptyHTML('오늘 예정된 보도계획이 없습니다.','주간 보도계획을 붙여넣으면 자동으로 날짜별 정리됩니다.');
     return `${demoNotice()}<section class="hero"><div class="eyebrow">RETAIL INDUSTRY · 09:00 EDITORIAL MEETING</div><h1>오전 8시, 보고할 기사부터.</h1><p>새벽 뉴스 · 주요 단독 · 무역통계 · 정부 발표를 함께 점검합니다.<br>평일 오전 9시 편집회의에 맞춘 유통산업부 취재데스크.</p><div class="hero-bottom"><button class="primary" data-action="goto" data-view="morning">08시 보고 후보 보기 ↗</button><span class="hero-note">평일 08:00 브리핑 · 09:00 보고 · 자료는 2시간 주기 수집 설계</span></div></section>
-    <div class="source-strip"><div><b>◷ 오전 8시 보고</b><small>보고 전 새벽 핵심 이슈</small><button data-action="goto" data-view="morning">확인 →</button></div><div><b>▤ 네이버 유통</b><small>경제 101 / 유통 310</small><button data-action="goto" data-view="retail">확인 →</button></div><div><b>★ 단독기사</b><small>[단독] 표기 뉴스 분리</small><button data-action="goto" data-view="exclusive">확인 →</button></div><div><b>▥ 무역·공공통계</b><small>K-stat · 관세청 · KATI</small><button data-action="goto" data-view="statistics">확인 →</button></div></div>
+    ${globalWatchHTML(true)}
+    ${dataWatchHTML()}
+    <div class="source-strip"><div><b>◷ 오전 8시 보고</b><small>보고 전 새벽 핵심 이슈</small><button data-action="goto" data-view="morning">확인 →</button></div><div><b>▤ 네이버 유통</b><small>경제 101 / 유통 310</small><button data-action="goto" data-view="retail">확인 →</button></div><div><b>↗ 해외 유통·소비</b><small>우리 기업 해외 · 해외 기업 한국</small><button data-action="goto" data-view="global">확인 →</button></div><div><b>▥ 무역·공공통계</b><small>K-stat · 관세청 · KATI</small><button data-action="goto" data-view="statistics">확인 →</button></div></div>
     <div class="sync-badge">공개 뉴스 데이터 상태: ${publicStatus()} <span>· 데이터가 없거나 갱신이 멈추면 공개 API 인증·작업 실행 기록을 확인하세요.</span></div>
     <section class="stats">${stat('오늘 수집 뉴스',ns.length,'건','≋')}${stat('오늘 보도계획',sch.length,'건','▤')}${stat('진행 중 발제',pending.length,'건','◇')}${stat('활성 키워드',data.keywords.filter(x=>x.enabled).length,'개','⌕')}</section>
     <div class="two-col"><section class="panel"><div class="panel-head"><div><h2>오늘의 주요 뉴스</h2><small>시간대별로 수집되는 뉴스 피드</small></div><button class="subtle-link" data-action="goto" data-view="news">전체 보기 →</button></div><div class="panel-body">${viewNews}</div></section>
@@ -190,12 +381,12 @@
   function windowTabs(){return `<div class="tab-strip"><button class="seg ${windowId==='all'?'active':''}" data-action="newsWindow" data-window="all">전체</button>${WINDOW_SET.map(w=>`<button class="seg ${windowId===w.id?'active':''}" data-action="newsWindow" data-window="${w.id}">${w.label}</button>`).join('')}</div>`;}
   function newsHTML(){
     const filtered=relevantNews();
-    const title='시간대별 네이버 뉴스';
+    const title='시간대별 국내·해외 유통 뉴스';
     return `${demoNotice()}${sectionHead(title,'정해진 6개 구간으로 뉴스를 분류합니다. 같은 뉴스의 여러 키워드 검색은 하나로 정리됩니다.',`<button class="secondary" data-action="copyReport">뉴스 요약 복사</button>`)}
     <div class="toolbar"><div class="date-filter"><span class="section-kicker" style="margin:0">기사 기준일</span><input id="news-date" type="date" value="${dateFilter}" /></div><input class="search-box" id="news-search" placeholder="기사 제목·키워드 검색" value="${esc(search)}" /></div>
     <div class="toolbar">${windowTabs()}</div><div class="news-window-info">${niceDate(dateFilter)} · ${windowId==='all'?'00:00~24:00':WINDOW_SET.find(w=>w.id===windowId)?.label} · 검색 결과 ${filtered.length}건 · 기사 발행시각 기준 / 수집시각과 다를 수 있음</div>
-    <section class="panel">${filtered.length?filtered.map(n=>`<article class="feed-card"><div class="feed-badge">${hhmmKst(n.published_at)}</div><div class="feed-body">${newsTitle(n)}<p class="feed-summary">${esc(n.summary||'검색 API에서 요약을 제공하지 않았습니다.')}</p><div class="feed-tags">${priorityBadge(flagForNews(n))}<span class="tag gray">${esc(n.source||'출처 확인')}</span>${(n.matched_keywords||[]).slice(0,5).map(k=>`<span class="tag blue">${esc(k)}</span>`).join('')}</div></div>${roleCanEdit()?`<div class="feed-actions"><button class="mini-action" data-action="pitchFromNews" data-id="${esc(n.id)}">+ 발제 등록</button></div>`:''}</article>`).join(''):emptyHTML('해당 구간에 표시할 뉴스가 없습니다.','날짜 또는 시간대를 바꿔 보세요.')}</section>
-    <p class="footer-hint">※ 네이버 API는 제목·요약·링크 정보를 제공합니다. 뉴스 전문 복제는 하지 않으며, 중복 URL은 통합합니다. 언론사별 늦은 송고·수정 및 검색 노출 차이로 일부 기사가 빠질 수 있습니다.</p>`;
+    <section class="panel">${filtered.length?filtered.map(n=>`<article class="feed-card"><div class="feed-badge">${hhmmKst(n.published_at)}</div><div class="feed-body">${newsTitle(n)}<p class="feed-summary">${esc(n.summary||'검색 API에서 요약을 제공하지 않았습니다.')}</p><div class="feed-tags">${priorityBadge(flagForNews(n))}<span class="tag gray">${esc(pressName(n))}</span>${(n.matched_keywords||[]).slice(0,5).map(k=>`<span class="tag blue">${esc(k)}</span>`).join('')}</div></div>${roleCanEdit()?`<div class="feed-actions"><button class="mini-action" data-action="pitchFromNews" data-id="${esc(n.id)}">+ 발제 등록</button></div>`:''}</article>`).join(''):emptyHTML('해당 구간에 표시할 뉴스가 없습니다.','날짜 또는 시간대를 바꿔 보세요.')}</section>
+    <p class="footer-hint">※ 네이버 검색 API 및 공개 글로벌 RSS는 제목·매체·시각·링크 중심입니다. 뉴스 전문 복제는 하지 않으며, 중복 URL은 통합합니다. 언론사별 늦은 송고·수정 및 검색 노출 차이로 일부 기사가 빠질 수 있습니다.</p>`;
   }
 
   const STAT_SOURCES = [
@@ -214,6 +405,107 @@
     [...a,...b].forEach(n=>{if(!n||!n.title)return;let k=n.url||n.original_link||n.title;if(!u.has(k))u.set(k,n);});
     return [...u.values()].sort((x,y)=>(new Date(y.published_at||0))-(new Date(x.published_at||0)));
   }
+  const KNOWN_PRESS = [
+    ['news1.kr','뉴스1'],['sports.khan.co.kr','스포츠경향'],['khan.co.kr','경향신문'],
+    ['sedaily.com','서울경제'],['dailian.co.kr','데일리안'],['imnews.imbc.com','MBC'],
+    ['imbc.com','MBC'],['wowtv.co.kr','한국경제TV'],['hankyung.com','한국경제'],
+    ['segye.com','세계일보'],['yonhapnews.co.kr','연합뉴스'],['yna.co.kr','연합뉴스'],
+    ['mk.co.kr','매일경제'],['biz.chosun.com','조선비즈'],['chosun.com','조선일보'],
+    ['apparelnews.co.kr','어패럴뉴스'],['fnnews.com','파이낸셜뉴스'],
+    ['etnews.com','전자신문'],['edaily.co.kr','이데일리'],['newsis.com','뉴시스'],
+    ['heraldcorp.com','헤럴드경제'],['asiae.co.kr','아시아경제'],
+    ['weekly.hankooki.com','주간한국'],['newsfarm.co.kr','한국농정신문']
+  ];
+  function pressName(n){
+    const url=safeUrl(n.original_url||n.original_link||n.url||'');
+    let host='';try{host=new URL(url).hostname.toLowerCase().replace(/^www\./,'');}catch{}
+    const source=String(n.source||'').trim();
+    const lookup=(v)=>KNOWN_PRESS.find(([domain])=>v===domain||v.endsWith('.'+domain));
+    const exact=lookup(host);if(exact)return exact[1];
+    if(source&&!/[.]|\//.test(source))return source;
+    const fromText=lookup(source.toLowerCase().replace(/^www\./,''));
+    if(fromText)return fromText[1];
+    if(host==='n.news.naver.com'||host==='news.naver.com')return source||'언론사 확인 필요';
+    return source||host||'언론사 확인 필요';
+  }
+  function morningWindow(){
+    const today=todayKst(),end=new Date(today+'T07:55:00+09:00');
+    return {today,end,start:new Date(end.getTime()-(13*60+55)*60000)};
+  }
+  function morningPool(){
+    const {start,end}=morningWindow();
+    return publicItems().filter(n=>n.published_at&&new Date(n.published_at)>=start&&new Date(n.published_at)<=end);
+  }
+  function editorialScore(n){
+    const t=String(n.title||''), desc=String(n.summary||'');
+    const all=t+' '+desc;
+    const focus=/유통|식품|젤리|과자|초코파이|식료품|소비자|쇼핑|할인|마트|백화점|편의점|외식|커피|카페|치킨|버거|패션|화장품|뷰티|무신사|올리브영|스타벅스|오리온|농심|풀무원|동원|라면|배달|쿠팡|이마트|롯데|11번가|가맹|프랜차이즈|니트|케이크|농산물|면세점|소매점|주류|맥주|소주|위스키|retail|grocery|consumer spending|food|beauty|cosmetic|fashion|Walmart|Costco|Nongshim|Buldak|Samyang/i;
+    if(!focus.test(t))return -1;
+    if(/부고|신간안내|경마|게임업계|주식 추천|증시 속보|연예계|정치권|사망|살인|보이스피싱|은행|금리|대출|보험업계|우주항공|정유|선거/i.test(t))return -1;
+    let score=5;
+    if(/\d+(?:[.,]\d+)?\s*(?:%|억|조|만원|만개|배|점|개월|곳)|전년|지난해|최저|최대|급증|급감|반토막/i.test(t))score+=12;
+    if(/매출|수출|소비|구매|결제|실적|가맹|유통망|인수|철수|규제|가격|물가|담합|리콜|개인정보/i.test(t))score+=8;
+    if(n.is_exclusive)score+=10;
+    if(n.importance==='주요')score+=5;
+    if(/해외|베트남|중국|미국|세계|글로벌/i.test(t))score+=2;
+    if(/신제품|기념|에디션|홍보|화보|팝업 행사|할인행사|프로모션|착용|인기|예고/i.test(t))score-=8;
+    if(/올해 사랑받은|새해맞이|크리스마스 가볼 만한|신간|패션 화보|추천 상품|할인쿠폰|광고모델|화보촬영/i.test(t))score-=12;
+    if(n.cross_border==='우리기업_해외'||n.cross_border==='해외기업_한국')score+=8;
+    if(desc.length>45)score+=2;
+    return score;
+  }
+  function selectedMorning(){
+    const ranked=morningPool().map(n=>({n,score:editorialScore(n)})).filter(x=>x.score>=5)
+      .sort((a,b)=>b.score-a.score||new Date(b.n.published_at)-new Date(a.n.published_at));
+    const chosen=[],seen=new Set();
+    for(const {n} of ranked){
+      if(chosen.length>=4)break;
+      const norm=String(n.title||'').replace(/[\W_]/g,'').slice(0,18);
+      if(seen.has(norm))continue;
+      seen.add(norm);chosen.push(n);
+    }
+    return chosen;
+  }
+  function clippedSummary(n){
+    let t=String(n.summary||'').replace(/\s+/g,' ').trim();
+    if(!t||t===n.title)return '';
+    // Search snippets can be partial; never pass them off as full verified reports.
+    const sentences=t.split(/(?<=[.!?。])\s+/).filter(Boolean);
+    t=sentences[0]||t;
+    return t.length>150?t.slice(0,147).replace(/\s+\S*$/,'')+'…':t;
+  }
+  function reportingAngle(n){
+    const text=(n.title||'')+' '+(n.summary||'');
+    if(/킹젤리|왕꿈틀이|젤리|과자|초코파이/i.test(text))return '해외 지역별 매출·성장률과 현지 제품·유통망 확대 여부 추가 취재.';
+    if(/물가|소비심리|할인|1\+1|케이크|검색량|크리스마스/i.test(text))return '기업별 실제 판매액·판매량과 비교 기간·조사 기준을 확인하고 소비 현장 추가 취재.';
+    if(/패션|의류|마뗑킴|더킴|니트|브랜드/i.test(text))return '사업 구조와 기존 브랜드의 매출·경영 변화, 판매 데이터 및 당사자 설명 추가 확인.';
+    if(/수출|무역|해외/i.test(text))return '관세청·무역협회 같은 품목 기준의 수출 실적과 국가별 변화, 기업 설명 확인.';
+    if(/인수|양도|매각|지분/i.test(text))return '거래 당사자와 계약·가격·절차의 진행 여부 직접 확인.';
+    if(/유출|리콜|제재|담합|공정위/i.test(text))return '관계기관 원자료, 피해·제재 범위와 당사자 해명 교차 확인.';
+    return '원자료와 수치의 비교 기준을 확인한 뒤 취재로 후속 각도가 있는지 판단.';
+  }
+  function reportCopyText(){
+    const rows=selectedMorning();if(!rows.length)return '';
+    const titles=rows.map(n=>'▶(취재 검토)'+n.title).join('\n');
+    const details=rows.map(n=>{
+       const source=pressName(n),time=n.published_at?hhmmKst(n.published_at):'시각 미확인';
+       const summary=clippedSummary(n);
+       const url=safeUrl(n.url||n.original_url||'');
+       return '▶(취재)'+n.title+'\n'+
+         '='+source+' '+(n.published_at?dayKst(n.published_at).slice(5).replace('-','월 ')+'일':'발행일 미확인')+' '+time+' 보도.'+
+         (summary?' '+summary:'')+'\n'+
+         '='+reportingAngle(n)+'\n'+
+         '=출처: '+source+' / '+(n.published_at?formatPub(n):'발행 시각 미확인')+' / '+(url||'링크 미확인');
+    }).join('\n');
+    return '2. 온라인\n'+titles+'\n\n4. 상세보고\n□온라인\n'+details;
+  }
+  function pressAndLinks(n){
+    let url=safeUrl(n.url||n.original_url),original=safeUrl(n.original_url||'');
+    const pub=pressName(n),pubDate=n.published_at?formatPub(n):'시각 확인 필요';
+    return `<div class="byline"><b>${esc(pub)}</b> · ${esc(pubDate)}</div>`+
+       (url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${original&&original!==url?'보도기사 보기 ↗':'기사 원문 보기 ↗'}</a>`:'기사 링크 미확인')+
+       (original&&original!==url?` &nbsp; · &nbsp; <a href="${esc(original)}" target="_blank" rel="noopener noreferrer">언론사 원문 ↗</a>`:'');
+  }
   function publicStatus(){
     const iso=publicSnapshot.generated_at, n=publicItems().length;
     if(!iso)return '<strong style="color:#bc5b3e">수집 데이터 미연결</strong>';
@@ -225,12 +517,12 @@
   function formatPub(n){return n.published_at?`${esc(dayKst(n.published_at))} ${esc(hhmmKst(n.published_at))}`:'발행 시각 미확인';}
   function publicTitle(n){const u=safeUrl(n.url||n.original_link);return u?`<a target="_blank" rel="noopener noreferrer" href="${esc(u)}">${esc(n.title)}</a>`:`<span>${esc(n.title)}</span>`;}
   function newsCards(items,empty='수집된 기사가 없습니다.'){
-    return items.length?items.slice(0,60).map(n=>`<article class="new-feed-item"><div class="new-feed-time">${formatPub(n)}</div><div class="new-feed-detail">${publicTitle(n)}<p>${esc(n.summary||'')}</p><div class="new-meta"><span>${esc(n.source||'언론사 확인 필요')}</span>${n.timestamp_basis?`<span>${esc(n.timestamp_basis)}</span>`:''}${n.section==='101/310'?'<span class="tag blue">네이버 유통</span>':''}${n.is_exclusive||/^\s*[\[【](단독|특종)/.test(n.title||'')?'<span class="tag amber">단독 표기</span>':''}${n.importance?`<span class="tag green">${esc(n.importance)}</span>`:''}</div></div></article>`).join(''):
+    return items.length?items.slice(0,60).map(n=>`<article class="new-feed-item"><div class="new-feed-time">${formatPub(n)}</div><div class="new-feed-detail">${publicTitle(n)}<p>${esc(n.summary||'')}</p><div class="new-meta"><span>${esc(pressName(n))}</span>${n.timestamp_basis?`<span>${esc(n.timestamp_basis)}</span>`:''}${n.section==='101/310'?'<span class="tag blue">네이버 유통</span>':''}${n.is_exclusive||/^\s*[\[【](단독|특종)/.test(n.title||'')?'<span class="tag amber">단독 표기</span>':''}${n.importance?`<span class="tag green">${esc(n.importance)}</span>`:''}</div></div></article>`).join(''):
       `<div class="empty"><span class="empty-icon">⌕</span><strong>${empty}</strong>출처 바로가기에서 원문을 확인하거나 공개 뉴스 JSON을 불러올 수 있습니다.<br>샘플 기사를 실제 뉴스처럼 표시하지 않습니다.</div>`;
   }
   function sourceSummary(){
     const st=publicSnapshot.source_status||{};
-    const pairs=[['네이버 검색 API','naver_search'],['네이버 유통섹션','naver_section'],['관세청 수출입','customs'],['aT KAMIS','kamis']];
+    const pairs=[['네이버 검색 API','naver_search'],['글로벌 공개 뉴스 RSS','global_rss'],['네이버 유통섹션','naver_section'],['관세청 수출입','customs'],['aT KAMIS','kamis']];
     if(!Object.keys(st).length)return '<div class="live-sources">외부 수집 상태 미연결 · 배포 및 API 인증 설정 필요</div>';
     return '<div class="live-sources">'+pairs.map(([title,key])=>{const x=st[key]||{};
        const cls=x.status==='ok'?'ok':x.status==='partial'?'partial':'disabled';
@@ -239,16 +531,18 @@
   function updateNotice(){return `<div class="info-banner"><b>갱신 기준:</b> 공개 수집 프로그램을 서버/깃허브 액션에서 약 2시간마다 실행하도록 구성했습니다. 오전 9시 보고용 사전 갱신은 평일 07:58 KST에 추가 예약돼 있습니다. GitHub 작업은 지연될 수 있으며 실제 가동 여부는 출처별 상태를 확인하세요. <b>마지막 적재:</b> ${publicStatus()}</div>${sourceSummary()}`;}
   function publicControls(){return `<div class="actions"><label class="secondary file-load" title="기사 JSON을 이 브라우저로 불러옵니다">수집 데이터 JSON 불러오기<input style="display:none" type="file" id="public-feed-import" accept="application/json,.json"></label><button class="secondary" data-desk-action="exportPublic">현재 데이터 저장</button></div>`;}
   function morningHTML(){
-    const today=todayKst(), end=new Date(today+'T07:55:00+09:00');
-    const start=new Date(end.getTime()-(13*60+55)*60000);
-    const rows=publicItems().filter(n=>{const d=new Date(n.published_at||0);return n.published_at&&d>=start&&d<=end;});
-    const high=rows.filter(n=>n.importance==='주요'||n.is_exclusive||/단독|가격|수출|리콜|가맹|공정위|유출|인상|인하|폐점|인수|실적|통계/.test(n.title||''));
-    return `${demoNotice()}${sectionHead('오전 8시 보고 후보','09:00 데스크 보고용 · 전일 18:00 이후 새 뉴스와 공공 통계 우선',`<button class="primary" data-desk-action="copyMorning">보고용 텍스트 복사</button>`)}
+    const rows=morningPool(), selected=selectedMorning();
+    const allImportant=rows.filter(n=>editorialScore(n)>=5);
+    const cards=selected.map((n,i)=>`<article class="morning-lead"><div class="morning-lead-top"><span class="rank">ONLINE ${String(i+1).padStart(2,'0')} · 취재 검토</span><span class="source">${esc(pressName(n))}</span></div><h3>${esc(n.title)}</h3><p>${esc(clippedSummary(n)||'제목 기반 발제 후보. 기사 원문과 실제 수치를 확인해야 합니다.')}</p>${pressAndLinks(n)}</article>`).join('');
+    return `${demoNotice()}${sectionHead('오전 8시 보고 후보','09:00 편집회의 · 신문 보고체로 바로 복사할 온라인 발제',`<button class="primary" data-desk-action="copyMorning">보고 원고 전체 복사</button>`)}
       ${updateNotice()}
-      <div class="morning-hero"><div><small>EDITORIAL BRIEFING</small><h2>08:00 취재 발제 · 09:00 보고</h2><p>전날 18:00~당일 07:55 KST 검색 API 제공시각 기준 후보입니다. 기사화 가치·원문 수치·최초 보도시각은 기자가 재검증하세요.</p></div><div class="morning-time">08<span>:</span>00</div></div>
-      <div class="two-col section-gap"><section class="panel"><div class="panel-head"><div><h2>우선 확인할 새벽 이슈</h2><small>헤드라인 기반 1차 선별 · 기사화 가치 검증 필요</small></div><span class="tag red">${high.length}건</span></div>${newsCards(high.slice(0,8),'보고 우선 후보가 아직 없습니다.')}</section>
-      <section class="panel"><div class="panel-head"><div><h2>지난 14시간 신규 기사</h2><small>중복 제거 · 발행시각 기준</small></div><span class="tag blue">${rows.length}건</span></div>${newsCards(rows.slice(0,8),'보고 시간대 기사가 없습니다.')}</section></div>
-      <div class="panel section-gap"><div class="panel-head"><div><h2>08시 보고 체크리스트</h2><small>기자·데스크 최종 확인</small></div></div><div class="report-check-grid"><div><b>① 어젯밤 대비 변화</b><p>속보·기업 발표·규제·업계 갈등 중 달라진 사실이 있는가?</p></div><div><b>② 단독 및 후속 가능성</b><p>타사 단독의 추가 확인 포인트와 기존 한경 보도 중복 여부</p></div><div><b>③ 숫자와 원자료</b><p>증감률·비교 기간·공표일·잠정/확정 구분 및 링크 확보</p></div><div><b>④ 오전 9시 의사결정</b><p>지면 톱/온라인/단신 구분, 취재처 및 오늘의 다음 행동</p></div></div></div>`;
+      ${globalWatchHTML(true)}
+      <div class="morning-hero"><div><small>EDITORIAL BRIEFING</small><h2>08:00 취재 발제 · 09:00 보고</h2><p>전날 18:00~당일 07:55 KST · 단순 뉴스 나열 대신 취재할 만한 최대 4건만 제안합니다.</p></div><div class="morning-time">08<span>:</span>00</div></div>
+      <div class="morning-copy-help">보도 매체와 기사 링크를 각 발제 아래 표시했습니다. 복사 원고는 <b>2. 온라인 → 4. 상세보고 → □온라인 → ▶(취재) / =설명</b> 형식입니다. 기사 원문 확인 전에는 ‘취재 검토’로 표기합니다.</div>
+      ${selected.length?`<div class="morning-lead-stack">${cards}</div>`:'<div class="data-watch-empty"><b>이번 오전 시간대에 확정적으로 추천할 온라인 후보가 없습니다.</b><span>연동 상태·수집시각을 확인하세요. 기사화 근거 없는 항목을 자동으로 채우지 않습니다.</span></div>'}
+      ${selected.length?`<section class="panel section-gap"><div class="panel-head"><div><h2>보고용 텍스트 미리보기</h2><small>불필요한 AI 설명 없이 사내 보고 구조만 유지 · 매체와 원문 링크 포함</small></div><button class="secondary" data-desk-action="copyMorning">복사</button></div><div style="padding:0 20px 20px"><div class="morning-reporter-view">${esc(reportCopyText())}</div></div></section>`:''}
+      <section class="panel section-gap"><div class="panel-head"><div><h2>그 외 새벽 기사</h2><small>추천에서 제외한 기사도 직접 확인할 수 있습니다. 전체 ${rows.length}건 중 1차 선별 ${allImportant.length}건.</small></div></div>${newsCards(rows.filter(x=>!selected.includes(x)).slice(0,9),'다른 신규 기사가 없습니다.')}</section>
+      <p class="footer-hint">※ 자동 선별은 네이버 검색 결과의 제목·요약을 토대로 하며, 기사화 판단·수치 검증·최초 단독 여부는 자동 확정하지 않습니다. 매체와 URL은 수집된 원문 정보에 따릅니다. 유통 섹션 전체 기사와 동일한 목록은 아닙니다.</p>`;
   }
   function retailHTML(){
     const rows=publicItems().filter(n=>n.section==='101/310'); const keywordRows=publicItems().filter(n=>n.category==='검색 API');
@@ -265,7 +559,7 @@
   }
   function statisticsHTML(){
     return `${demoNotice()}${sectionHead('무역통계 · 공개 데이터룸','유통·식품·외식 취재에서 바로 열어볼 원자료. 공개 수치의 단위·발표일·잠정치 여부를 함께 확인합니다.',publicControls())}
-      ${updateNotice()}<div class="stat-source-grid">${STAT_SOURCES.map(x=>`<article class="stat-source"><div class="stat-source-top"><span class="tag green">${esc(x.cat)}</span><span class="stat-cadence">${esc(x.cadence)}</span></div><h3>${esc(x.name)}</h3><p>${esc(x.desc)}</p><div class="stat-caution">확인: ${esc(x.caution)}</div><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">공식 원자료 열기 ↗</a></article>`).join('')}</div>
+      ${updateNotice()}${dataWatchHTML()}<div class="stat-source-grid">${STAT_SOURCES.map(x=>`<article class="stat-source"><div class="stat-source-top"><span class="tag green">${esc(x.cat)}</span><span class="stat-cadence">${esc(x.cadence)}</span></div><h3>${esc(x.name)}</h3><p>${esc(x.desc)}</p><div class="stat-caution">확인: ${esc(x.caution)}</div><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">공식 원자료 열기 ↗</a></article>`).join('')}</div>
       <section class="panel section-gap"><div class="panel-head"><div><h2>자동 연동된 공공통계</h2><small>관세청 월간 HS 품목별 수출액 · aT KAMIS 당근/토마토/김 가격. 출처·단위·비교시점을 검증한 항목만 수록</small></div><span class="tag blue">${(publicSnapshot.statistics||[]).length}건</span></div>
        <div class="stats-table-wrap"><table class="desk-table"><thead><tr><th>품목 · 기관</th><th>기준 시점</th><th>지표값 · 단위</th><th>전년 대비</th><th>공식 출처</th></tr></thead><tbody>${(publicSnapshot.statistics||[]).slice(0,100).map(x=>`<tr><td><b>${esc(x.label)}</b><small>${esc(x.provider)} · ${esc(x.method||'')}</small></td><td>${esc(x.period||'')}</td><td>${esc(x.value||'')} ${esc(x.unit||'')}</td><td>${esc(x.change||'미확인')}${x.normal_year_change?`<br><small>평년비 ${esc(x.normal_year_change)}</small>`:''}<small>비교시점 ${esc(x.comparison_period||'-')}</small></td><td><a href="${esc(safeUrl(x.reference_url))}" target="_blank" rel="noopener noreferrer">원자료 ↗</a><small>${esc(x.provisional||'')}</small></td></tr>`).join('')||'<tr><td colspan="5" style="text-align:center;padding:28px;color:#8294a6">아직 검증된 자동 통계 데이터가 없습니다. 관세청·KAMIS 인증키를 배포 환경에 등록하세요.</td></tr>'}</tbody></table></div>
        <div class="stats-footnote">위 숫자는 외부 공공 API에서 수집한 원자료이며, 비교 기준이 확인되지 않으면 증감률을 표시하지 않습니다. 기사에 인용하기 전 공표일·잠정/확정·HS 범위·조사 단위를 다시 확인하세요.</div></section>
@@ -276,12 +570,15 @@
   function statEditor(){
     openModal(`${modalHead('공개 통계 수치 등록','반드시 공식 발표 자료 확인 후 입력해 주세요.')}<form id="stat-editor"><div class="form-grid"><label class="field">지표명<input name="label" required placeholder="예: 화장품 월간 수출액"></label><label class="field">기관·출처<input name="provider" required placeholder="관세청 / K-stat"></label><label class="field">기준 기간<input name="period" required placeholder="2026-11"></label><label class="field">수치<input name="value" required placeholder="숫자"></label><label class="field">단위<input name="unit" required placeholder="백만달러"></label><label class="field">전년동기 증감<input name="change" placeholder="+12.5%"></label><label class="field wide">공식 원자료 URL<input name="url" type="url" required placeholder="https://..."></label></div><div class="modal-actions"><button type="button" class="secondary" data-action="closeModal">취소</button><button class="primary" type="submit">등록</button></div></form>`);
   }
+  function copyPlain(text,okMessage){
+    if(navigator.clipboard?.writeText){navigator.clipboard.writeText(text).then(()=>toast(okMessage)).catch(()=>legacyCopy());return;}
+    legacyCopy();
+    function legacyCopy(){const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(okMessage);}catch{toast('복사 권한이 없습니다. 텍스트를 직접 선택해 주세요.');}ta.remove();}
+  }
   function copyMorning(){
-    const today=todayKst(); const end=new Date(today+'T07:55:00+09:00'),start=new Date(end.getTime()-(13*60+55)*60000);
-    const rows=publicItems().filter(n=>{let d=new Date(n.published_at||0);return n.published_at&&d>=start&&d<=end;}).slice(0,10);
-    const txt=`[유통산업부 오전 8시 보고 후보]\n확인일: ${todayKst()} (한국시간)\n실제 보도·숫자 확인 후 사용\n`+rows.map((n,i)=>`\n${i+1}. ${n.title}\n- 매체: ${n.source||'출처 확인'} / 발행: ${formatPub(n)}\n- 링크: ${n.url||n.original_link||'미확인'}\n- 후속 확인: 최초 보도·변화·원자료·업계 반응`).join('\n');
-    if(!rows.length){toast('복사할 실제 뉴스가 없습니다. 데이터 연동 후 이용하세요.');return;}
-    navigator.clipboard?.writeText(txt).then(()=>toast('오전 보고 후보를 복사했습니다.')).catch(()=>toast('브라우저에서 복사 권한을 확인하세요.'));
+    const txt=reportCopyText();
+    if(!txt){toast('현재 오전 보고용 뉴스 후보가 없습니다.');return;}
+    copyPlain(txt,'사내 보고 양식으로 복사했습니다.');
   }
   function exportPublic(){
     const blob=new Blob([JSON.stringify(publicSnapshot,null,2)],{type:'application/json'}), url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='retail_public_feed.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
@@ -294,9 +591,9 @@
       if(!res.ok) return;
       const json=await res.json();
       if(!json||!Array.isArray(json.items))return;
-      publicSnapshot={generated_at:json.generated_at||null, source_status:json.source_status||{}, morning:json.morning||{},
+      publicSnapshot={generated_at:json.generated_at||null, source_status:json.source_status||{}, morning:json.morning||{},global_watch:Array.isArray(json.global_watch)?json.global_watch:[],
          statistics:Array.isArray(json.statistics)?json.statistics.filter(x=>x && x.label && x.provider && x.reference_url).slice(0,200):[],
-         items:json.items.slice(0,500).filter(x=>x && validFeedItem(x)).map(x=>({title:String(x.title||''),url:String(x.url||''),source:String(x.source||''),summary:String(x.summary||''),published_at:String(x.published_at||''),timestamp_basis:String(x.timestamp_basis||''),section:String(x.section||''),category:String(x.category||''),is_exclusive:!!x.is_exclusive,importance:String(x.importance||''),matched_keywords:x.matched_keywords||[]}))};
+         items:json.items.slice(0,500).filter(x=>x && validFeedItem(x)).map(x=>({title:String(x.title||''),url:String(x.url||''),source:String(x.source||''),summary:String(x.summary||''),published_at:String(x.published_at||''),timestamp_basis:String(x.timestamp_basis||''),section:String(x.section||''),category:String(x.category||''),is_exclusive:!!x.is_exclusive,importance:String(x.importance||''),cross_border:String(x.cross_border||''),aggregator:String(x.aggregator||''),original_url:String(x.original_url||''),matched_keywords:x.matched_keywords||[]}))};
       render();
     }catch(e){/* No public_feed.json deployed yet; other newsroom features remain available. */}
   }
@@ -304,6 +601,7 @@
     const b=e.target.closest('[data-desk-action]'); if(!b)return;
     const a=b.dataset.deskAction;
     if(a==='copyMorning')copyMorning();
+    if(a==='copyDataLead')copyDataLead(b.dataset.insightId);
     if(a==='exportPublic')exportPublic();
     if(a==='addStat')statEditor();
     if(a==='delStat'){saveStats(getSavedStats().filter(x=>x.id!==b.dataset.id));render();}
@@ -319,7 +617,7 @@
     if(e.target.id!=='public-feed-import')return;
     const f=e.target.files?.[0];if(!f)return;
     try{const obj=JSON.parse(await f.text());if(!Array.isArray(obj.items))throw Error('items 배열 없음');
-      publicSnapshot={generated_at:obj.generated_at||new Date().toISOString(),items:obj.items.slice(0,500)};
+      publicSnapshot={generated_at:obj.generated_at||new Date().toISOString(),items:obj.items.slice(0,500),statistics:Array.isArray(obj.statistics)?obj.statistics:[],source_status:obj.source_status||{},morning:obj.morning||{},global_watch:Array.isArray(obj.global_watch)?obj.global_watch:[]};
       render();toast(`공개 뉴스 ${publicSnapshot.items.length}건을 불러왔습니다.`);
     }catch(err){toast('올바른 공개 뉴스 JSON 파일이 아닙니다.');}
   });
