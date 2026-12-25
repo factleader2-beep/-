@@ -1,1 +1,72 @@
+name: Update and publish public retail desk
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - 'index.html'
+      - 'collector.py'
+      - 'requirements.txt'
+      - '.github/workflows/refresh.yml'
+      - 'tests/**'
+  workflow_dispatch:
+  schedule:
+    # UTC (02-hour cadence). GitHub Actions can be delayed.
+    - cron: '15 */2 * * *'
+    # Weekday 07:58 KST = preceding UTC day 22:58 (Sunday..Thursday).
+    - cron: '58 22 * * 0-4'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: retail-desk-refresh
+  cancel-in-progress: false
+jobs:
+  refresh-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Validate source parsers
+        run: python -m unittest discover -s tests -v
+      - name: Collect public articles and government statistics
+        env:
+          NAVER_HUB_CLIENT_ID: ${{ secrets.NAVER_HUB_CLIENT_ID }}
+          NAVER_HUB_CLIENT_SECRET: ${{ secrets.NAVER_HUB_CLIENT_SECRET }}
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
+          KAMIS_CERT_KEY: ${{ secrets.KAMIS_CERT_KEY }}
+          KAMIS_CERT_ID: ${{ secrets.KAMIS_CERT_ID }}
+          # Requires legal/robots review. No section-restricted official API.
+          NAVER_SECTION_FETCH: '0'
+        run: python collector.py --output public_feed.json
+      - name: Save public snapshot to repository
+        run: |
+          git config user.name 'retail-desk-bot'
+          git config user.email 'retail-desk-bot@users.noreply.github.com'
+          git add public_feed.json
+          git diff --cached --quiet || (git commit -m 'Refresh public retail news and statistics' && git push)
+      - name: Stage public-only site files
+        run: |
+          mkdir -p _site
+          cp index.html public_feed.json _site/
+          touch _site/.nojekyll
+          # config.js is intentionally NEVER copied to public Pages.
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
 
