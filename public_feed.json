@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-25T09:38:35.337999+00:00",
+  "site": "한국경제신문 유통산업부 공개 뉴스·통계 (베타)",
+  "source_notes": [
+    "네이버 검색 API 결과는 검색어 기반이며 네이버 경제/유통 101/310 섹션에 포함된다는 뜻이 아닙니다.",
+    "published_at=네이버에 제공된 시각(원본 발행/최초 보도와 다를 수 있음).",
+    "단독 표기는 제목 표시일 뿐 최초 단독 여부를 검증한 것이 아닙니다.",
+    "공개 기사 메타데이터만 저장. 개인 연락처·미공개 보도계획·엠바고 정보 포함 금지.",
+    "통계는 원자료 월/시점·단위·품목코드를 확인한 결과만 표시. 비공개 인증키 출력하지 않음."
+  ],
+  "source_status": {
+    "naver_search": {
+      "status": "needs_key",
+      "detail": "NAVER API HUB Client ID/Secret 미설정",
+      "count": 0
+    },
+    "naver_section": {
+      "status": "not_enabled",
+      "detail": "101/310 직접 수집은 별도 이용조건 검토 후 NAVER_SECTION_FETCH=1로 활성화 (기본은 원문 링크)",
+      "count": 0
+    },
+    "customs": {
+      "status": "needs_key",
+      "detail": "공공데이터포털 관세청 품목별 수출입실적 API 서비스키 미설정",
+      "count": 0
+    },
+    "kamis": {
+      "status": "needs_key",
+      "detail": "KAMIS 인증키/인증 ID 미설정",
+      "count": 0
+    }
+  },
+  "items": [],
+  "statistics": [],
+  "morning": {
+    "window_start": "2026-12-24T09:00:00+00:00",
+    "window_end": "2026-12-24T22:55:00+00:00",
+    "headline_based_only": true,
+    "no_reporter_verification": true,
+    "items": []
+  }
+}
