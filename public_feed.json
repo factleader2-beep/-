@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:19:44.608349+00:00",
+  "generated_at": "2026-12-25T12:21:50.601377+00:00",
   "site": "한국경제신문 유통산업부 공개 뉴스·통계 (베타)",
   "source_notes": [
     "네이버 검색 API 결과는 검색어 기반이며 네이버 경제/유통 101/310 섹션에 포함된다는 뜻이 아닙니다.",
@@ -23,7 +23,7 @@
     "global_rss": {
       "status": "ok",
       "detail": "Google 뉴스 공개 검색 RSS · 13/13 검색 성공 · 기사 원문 확인 필요",
-      "count": 56
+      "count": 55
     },
     "customs": {
       "status": "needs_key",
@@ -37,6 +37,26 @@
     }
   },
   "items": [
+    {
+      "id": "fc1eae75b6e626fa",
+      "title": "한국 와서 대체 얼마를 쓰길래…외국인 관광객 2100만명 넘자 벌어진 일",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696621?sid=101",
+      "source": "www.sedaily.com",
+      "summary": "쇼핑업에서는 레저용품(72.6%), 백화점과 대형마트 등 대형쇼핑몰(55.1%), 편의점과 슈퍼마켓 등 기타 관광쇼핑(48.8%)의 결제액 증가세가 두드러졌다. 중국인은 쇼핑, 일본인은 식음료…의료·웰니스 소비도 확대...",
+      "published_at": "2026-12-25T12:20:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "대형마트",
+        "편의점"
+      ],
+      "original_url": "https://www.sedaily.com/article/20131115?ref=naver",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
     {
       "id": "d13546b057f40594",
       "title": "캣츠아이 윤채와 다니엘라의 못 말리는 K-사랑",
@@ -3026,6 +3046,25 @@
       "api_provider": "NAVER API HUB"
     },
     {
+      "id": "ed30427195103183",
+      "title": "한류 타고 세계로..농진원, 농식품 중소기업 해외 판로 넓혔다",
+      "url": "https://kpenews.com/View.aspx?No=4374395",
+      "source": "kpenews.com",
+      "summary": "온라인에서는 컬리의 미국 온라인 쇼핑몰에 전용 판매관을 마련하고 기획전을 운영해 12월 21일 기준 약 30억 원의 매출을 올렸다. 이는 당초 목표인 8억 원의 약 3.7배에 달하는 성과이다. 오프라인에서는 싱가포르와...",
+      "published_at": "2026-12-25T02:12:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "온라인쇼핑"
+      ],
+      "original_url": "https://kpenews.com/View.aspx?No=4374395",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
       "id": "4a6f32b9a9e60f10",
       "title": "25년 아울렛 외길 홍성열 회장, CEO 대상 수상",
       "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578646642718",
@@ -3042,25 +3081,6 @@
         "온라인쇼핑"
       ],
       "original_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578646642718",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
-      "id": "ed30427195103183",
-      "title": "한류 타고 세계로..농진원, 농식품 중소기업 해외 판로 넓혔다",
-      "url": "https://kpenews.com/View.aspx?No=4374395",
-      "source": "kpenews.com",
-      "summary": "온라인에서는 컬리의 미국 온라인 쇼핑몰에 전용 판매관을 마련하고 기획전을 운영해 12월 21일 기준 약 30억 원의 매출을 올렸다. 이는 당초 목표인 8억 원의 약 3.7배에 달하는 성과이다. 오프라인에서는 싱가포르와...",
-      "published_at": "2026-12-25T02:12:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "온라인쇼핑"
-      ],
-      "original_url": "https://kpenews.com/View.aspx?No=4374395",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -3225,25 +3245,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "21d42f7e2720e7dd",
-      "title": "카카오, 이모티콘 교환장터에 100만 명 참여…유망 IP 육성 ‘속도’",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696546?sid=105",
-      "source": "www.sedaily.com",
-      "summary": "GS리테일과 협업해 인기 이모티콘을 활용한 굿즈 4종을 편의점 GS25에서 선보이기도 했다. 창작자와 팬의 접점도 넓히는 중이다. 카카오는 올해 9월 이모티콘 서비스에 ‘콘텐츠’ 탭을 베타 버전으로 선보였다....",
-      "published_at": "2026-12-25T02:01:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "편의점"
-      ],
-      "original_url": "https://www.sedaily.com/article/20131011?ref=naver",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "45ef545d4e1e4df9",
       "title": "이마트, 장기근속 직원 권고사직…기본급 40개월분 지급",
       "url": "https://n.news.naver.com/mnews/article/011/0004696553?sid=102",
@@ -3261,6 +3262,25 @@
         "프랜차이즈"
       ],
       "original_url": "https://www.sedaily.com/article/20131044?ref=naver",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "21d42f7e2720e7dd",
+      "title": "카카오, 이모티콘 교환장터에 100만 명 참여…유망 IP 육성 ‘속도’",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696546?sid=105",
+      "source": "www.sedaily.com",
+      "summary": "GS리테일과 협업해 인기 이모티콘을 활용한 굿즈 4종을 편의점 GS25에서 선보이기도 했다. 창작자와 팬의 접점도 넓히는 중이다. 카카오는 올해 9월 이모티콘 서비스에 ‘콘텐츠’ 탭을 베타 버전으로 선보였다....",
+      "published_at": "2026-12-25T02:01:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "편의점"
+      ],
+      "original_url": "https://www.sedaily.com/article/20131011?ref=naver",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -3379,27 +3399,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "f1993562bfc7f13a",
-      "title": "지인에겐 실속, 나에겐 보상…달라진 연말 선물",
-      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098050",
-      "source": "www.jnilbo.com",
-      "summary": "25일 유통업계에 따르면 여론조사기관 코리아데이터월드가 이달 12~13일 전국 만 19~69세 성인 남녀 700명을 대상으로 조사한 결과 크리스마스 선물 대상(복수응답) 1위는 '가족 또는 친척'(42.9%)이었고 2위는 '본인'(20.9...",
-      "published_at": "2026-12-25T01:57:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "외식업계",
-        "유통업계",
-        "편의점"
-      ],
-      "original_url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098050",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "4415f1367dc70cc5",
       "title": "“나 자신, 올해도 수고했어”···나에게 지갑 여는 연말",
       "url": "https://n.news.naver.com/mnews/article/032/0003491264?sid=101",
@@ -3421,21 +3420,23 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "fc4c3f266059eb22",
-      "title": "막내 호랑이가 \"저 잘했죠?\" 묻자 김도영의 '엄근진' 답변",
-      "url": "https://n.news.naver.com/mnews/article/047/0002540723?sid=102",
-      "source": "www.ohmynews.com",
-      "summary": "일부러 밥을 사주고 편의점에 데려가 물건을 고르라고 했다. \"저도 (훈련) 캠프에 처음 갔을 때 형들이 전부 사주셔서 돈 한 번 안 썼었거든요. 그 순간이 좋은 기억으로 남았어요. 다른 부분은 몰라도 이런 거라도...",
-      "published_at": "2026-12-25T01:52:00+00:00",
+      "id": "f1993562bfc7f13a",
+      "title": "지인에겐 실속, 나에겐 보상…달라진 연말 선물",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098050",
+      "source": "www.jnilbo.com",
+      "summary": "25일 유통업계에 따르면 여론조사기관 코리아데이터월드가 이달 12~13일 전국 만 19~69세 성인 남녀 700명을 대상으로 조사한 결과 크리스마스 선물 대상(복수응답) 1위는 '가족 또는 친척'(42.9%)이었고 2위는 '본인'(20.9...",
+      "published_at": "2026-12-25T01:57:00+00:00",
       "timestamp_basis": "네이버에 제공된 시각",
       "section": "",
       "category": "검색 API",
       "is_exclusive": false,
       "importance": "관심",
       "matched_keywords": [
+        "외식업계",
+        "유통업계",
         "편의점"
       ],
-      "original_url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295738&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+      "original_url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098050",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -3455,6 +3456,25 @@
         "편의점"
       ],
       "original_url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296272&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "fc4c3f266059eb22",
+      "title": "막내 호랑이가 \"저 잘했죠?\" 묻자 김도영의 '엄근진' 답변",
+      "url": "https://n.news.naver.com/mnews/article/047/0002540723?sid=102",
+      "source": "www.ohmynews.com",
+      "summary": "일부러 밥을 사주고 편의점에 데려가 물건을 고르라고 했다. \"저도 (훈련) 캠프에 처음 갔을 때 형들이 전부 사주셔서 돈 한 번 안 썼었거든요. 그 순간이 좋은 기억으로 남았어요. 다른 부분은 몰라도 이런 거라도...",
+      "published_at": "2026-12-25T01:52:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "편의점"
+      ],
+      "original_url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295738&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -3883,6 +3903,25 @@
       "api_provider": "NAVER API HUB"
     },
     {
+      "id": "af2a70de1b6facc3",
+      "title": "백신 넘어 치료제로…모더나의 mRNA 도전",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=425129",
+      "source": "www.medipana.com",
+      "summary": "이 치료제는 흑색종 환자를 대상으로 한 임상 3상에서 키트루다와 병용투여했을 때 키트루다 단독요법 대비 암 재발 또는 사망 위험을 42% 낮췄다. 미국 식품의약국(FDA)은 우선심사를 결정하고 내년 6월 28일을...",
+      "published_at": "2026-12-25T01:08:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "[단독] 식품"
+      ],
+      "original_url": "https://www.medipana.com/news/articleView.html?idxno=425129",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
       "id": "18745dbe0eb10b69",
       "title": "무신사, 올해 IP 협업 거래액 184억원…엔터·게임·식음료까지",
       "url": "https://www.slist.kr/news/articleView.html?idxno=792477",
@@ -3899,25 +3938,6 @@
         "무신사 해외 매장"
       ],
       "original_url": "https://www.slist.kr/news/articleView.html?idxno=792477",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
-      "id": "af2a70de1b6facc3",
-      "title": "백신 넘어 치료제로…모더나의 mRNA 도전",
-      "url": "https://www.medipana.com/news/articleView.html?idxno=425129",
-      "source": "www.medipana.com",
-      "summary": "이 치료제는 흑색종 환자를 대상으로 한 임상 3상에서 키트루다와 병용투여했을 때 키트루다 단독요법 대비 암 재발 또는 사망 위험을 42% 낮췄다. 미국 식품의약국(FDA)은 우선심사를 결정하고 내년 6월 28일을...",
-      "published_at": "2026-12-25T01:08:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "[단독] 식품"
-      ],
-      "original_url": "https://www.medipana.com/news/articleView.html?idxno=425129",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -4055,25 +4075,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "cd5f58e5b58abf78",
-      "title": "움버거앤윙스, 나초와 함께 취향껏 즐기는 '버거 타코마요' 신메뉴 선보...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790953",
-      "source": "www.gukjenews.com",
-      "summary": "치킨 프랜차이즈 '푸라닭 치킨'을 운영하는 ㈜아이더스에프앤비(대표이사 장성식)의 치킨 버거·윙 전문 브랜드 '움버거앤윙스'가 신메뉴 '버거 타코마요'와 사이드 메뉴 4종을 선보였다. 이번 신메뉴 '버거 타코마요'는...",
-      "published_at": "2026-12-25T01:00:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "프랜차이즈"
-      ],
-      "original_url": "https://www.gukjenews.com/news/articleView.html?idxno=3790953",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "e251e8a95cf41a1f",
       "title": "[연말기획 / 위기의 식탁②] 플랫폼 거래비용에 짓눌린 외식업계···소...",
       "url": "https://www.seoulfn.com/news/articleView.html?idxno=646616",
@@ -4091,6 +4092,25 @@
         "프랜차이즈"
       ],
       "original_url": "https://www.seoulfn.com/news/articleView.html?idxno=646616",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "cd5f58e5b58abf78",
+      "title": "움버거앤윙스, 나초와 함께 취향껏 즐기는 '버거 타코마요' 신메뉴 선보...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790953",
+      "source": "www.gukjenews.com",
+      "summary": "치킨 프랜차이즈 '푸라닭 치킨'을 운영하는 ㈜아이더스에프앤비(대표이사 장성식)의 치킨 버거·윙 전문 브랜드 '움버거앤윙스'가 신메뉴 '버거 타코마요'와 사이드 메뉴 4종을 선보였다. 이번 신메뉴 '버거 타코마요'는...",
+      "published_at": "2026-12-25T01:00:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "프랜차이즈"
+      ],
+      "original_url": "https://www.gukjenews.com/news/articleView.html?idxno=3790953",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -4170,26 +4190,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "676119ab493f261f",
-      "title": "[中 화장품 시장 리포트②] 중국 화장품 11월 수출 30.86% 증가…미국 성...",
-      "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313568",
-      "source": "www.thebk.co.kr",
-      "summary": "뷰티경제는 2022년부터 중국 해관총서 통계를 바탕으로 화장품 수출입 데이터를 분석하며 중국 뷰티 시장의 변화를 추적해 왔다. 중국 화장품 수입시장의 국가별 경쟁 구도와 중국 화장품의 글로벌 수출...",
-      "published_at": "2026-12-25T00:52:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "주요",
-      "matched_keywords": [
-        "K뷰티",
-        "화장품 수출"
-      ],
-      "original_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313568",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "dca4be65915c5f16",
       "title": "[K-뷰티 수출 빅데이터 리포트 ③] 입술화장품 물량↑ 수출단가 ↓...영...",
       "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313482",
@@ -4206,6 +4206,26 @@
         "화장품 수출"
       ],
       "original_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313482",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "676119ab493f261f",
+      "title": "[中 화장품 시장 리포트②] 중국 화장품 11월 수출 30.86% 증가…미국 성...",
+      "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313568",
+      "source": "www.thebk.co.kr",
+      "summary": "뷰티경제는 2022년부터 중국 해관총서 통계를 바탕으로 화장품 수출입 데이터를 분석하며 중국 뷰티 시장의 변화를 추적해 왔다. 중국 화장품 수입시장의 국가별 경쟁 구도와 중국 화장품의 글로벌 수출...",
+      "published_at": "2026-12-25T00:52:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "주요",
+      "matched_keywords": [
+        "K뷰티",
+        "화장품 수출"
+      ],
+      "original_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313568",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -4716,25 +4736,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "431a694d1ea6655a",
-      "title": "오사카 시계 쇼핑 가이드, 우메다·신사이바시 추천 매장 4곳",
-      "url": "https://www.esquirekorea.co.kr/article/1915537",
-      "source": "www.esquirekorea.co.kr",
-      "summary": "오사카역과 이어진 쇼핑몰에서 검수된 빈티지를 만나는 베스트 빈티지(BEST VINTAGE) 그랜드 프런트 오사카... 공식 온라인 숍의 상품 페이지에는 시계 상태와 부속품, 보증 유무, 재고가 있는 매장이 적혀 있습니다....",
-      "published_at": "2026-12-25T00:02:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "온라인쇼핑"
-      ],
-      "original_url": "https://www.esquirekorea.co.kr/article/1915537",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "9ab4f0dcf4a759cf",
       "title": "팜메디몰, 상처 관리용 의료기기 ‘약간빨겔’ 판매액 1억 원 돌파",
       "url": "https://www.livesnews.com/news/article.html?no=67483",
@@ -4750,6 +4751,25 @@
         "온라인쇼핑"
       ],
       "original_url": "https://www.livesnews.com/news/article.html?no=67483",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "431a694d1ea6655a",
+      "title": "오사카 시계 쇼핑 가이드, 우메다·신사이바시 추천 매장 4곳",
+      "url": "https://www.esquirekorea.co.kr/article/1915537",
+      "source": "www.esquirekorea.co.kr",
+      "summary": "오사카역과 이어진 쇼핑몰에서 검수된 빈티지를 만나는 베스트 빈티지(BEST VINTAGE) 그랜드 프런트 오사카... 공식 온라인 숍의 상품 페이지에는 시계 상태와 부속품, 보증 유무, 재고가 있는 매장이 적혀 있습니다....",
+      "published_at": "2026-12-25T00:02:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "온라인쇼핑"
+      ],
+      "original_url": "https://www.esquirekorea.co.kr/article/1915537",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -4811,25 +4831,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "df8e36030eea32c4",
-      "title": "[시선] 마운자로 유통업체 출혈 경쟁…해외로 향한 소비자 발길 돌릴까",
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89755",
-      "source": "www.pointe.co.kr",
-      "summary": "한국릴리 6% 이하 마진율 '출혈경쟁'...전체 수익성 악화 우려 24일 의약품유통업계에 따르면 한국릴리는 마운자로를 공급하는 의약품유통업체에 약 6%의 유통마진을 제공하고 있다. 그러나 일부 업체는 약국 거래처를...",
-      "published_at": "2026-12-25T00:00:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "유통업계"
-      ],
-      "original_url": "https://www.pointe.co.kr/news/articleView.html?idxno=89755",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "61da99ed1cbf56c0",
       "title": "불황에도 고급 술은 팔린다···위스키·고량주 수입액 증가",
       "url": "https://www.seoulfn.com/news/articleView.html?idxno=646508",
@@ -4864,6 +4865,25 @@
         "유통업계"
       ],
       "original_url": "https://www.newspost.kr/news/articleView.html?idxno=228811",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "df8e36030eea32c4",
+      "title": "[시선] 마운자로 유통업체 출혈 경쟁…해외로 향한 소비자 발길 돌릴까",
+      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89755",
+      "source": "www.pointe.co.kr",
+      "summary": "한국릴리 6% 이하 마진율 '출혈경쟁'...전체 수익성 악화 우려 24일 의약품유통업계에 따르면 한국릴리는 마운자로를 공급하는 의약품유통업체에 약 6%의 유통마진을 제공하고 있다. 그러나 일부 업체는 약국 거래처를...",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "유통업계"
+      ],
+      "original_url": "https://www.pointe.co.kr/news/articleView.html?idxno=89755",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -4925,25 +4945,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "2aa07b370b234a0b",
-      "title": "푸줏간고기도시락, 소상공인시장진흥공단 주관 '2026 우수프랜차이즈' ...",
-      "url": "https://www.thepublic.kr/news/articleView.html?idxno=333166",
-      "source": "www.thepublic.kr",
-      "summary": "외식 프랜차이즈 브랜드 푸줏간고기도시락이 중소벤처기업부와 소상공인시장진흥공단이 주관하는 '2026년 프랜차이즈 수준평가'에서 Ⅱ등급을 획득해 우수프랜차이즈로 선정됐다. 운영사인 저스트컴퍼니는 지난 16일...",
-      "published_at": "2026-12-25T00:00:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "프랜차이즈"
-      ],
-      "original_url": "https://www.thepublic.kr/news/articleView.html?idxno=333166",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "d866f6c8f8f53a9e",
       "title": "\"310억, 쪼개보면 안 비싸다\"… NC 단장이 밝힌 김주원 역대 최고액 비화...",
       "url": "https://m.sports.naver.com/kbaseball/article/014/0005624617",
@@ -4959,6 +4960,25 @@
         "프랜차이즈"
       ],
       "original_url": "https://www.fnnews.com/news/202612240639449251",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "2aa07b370b234a0b",
+      "title": "푸줏간고기도시락, 소상공인시장진흥공단 주관 '2026 우수프랜차이즈' ...",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=333166",
+      "source": "www.thepublic.kr",
+      "summary": "외식 프랜차이즈 브랜드 푸줏간고기도시락이 중소벤처기업부와 소상공인시장진흥공단이 주관하는 '2026년 프랜차이즈 수준평가'에서 Ⅱ등급을 획득해 우수프랜차이즈로 선정됐다. 운영사인 저스트컴퍼니는 지난 16일...",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "프랜차이즈"
+      ],
+      "original_url": "https://www.thepublic.kr/news/articleView.html?idxno=333166",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -5001,25 +5021,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "f2c7c075b8147176",
-      "title": "AI 에이전트 8종, 나 대신 일 시켜봤더니…의외의 결과 [스프]",
-      "url": "https://n.news.naver.com/mnews/article/055/0001413077?sid=101",
-      "source": "news.sbs.co.kr",
-      "summary": "연구진은 네 개의 가상 온라인 쇼핑몰을 구축한 뒤, AI 에이전트에게 상품 검색부터 가격 비교, 장바구니 담기, 결제에 이르는 업무를 맡겼습니다. 연구진은 AI가 쇼핑몰을 이용하는 여러 방식을 비교했는데...",
-      "published_at": "2026-12-25T00:00:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "온라인쇼핑"
-      ],
-      "original_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908606&plink=ORI&cooper=NAVER",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "17874a6f5f7bce9b",
       "title": "딱 12월까지만…'트립닷컴 호텔·항공권 할인코드' 즉시 받는 법",
       "url": "https://www.wikitree.co.kr/articles/1186219",
@@ -5035,6 +5036,25 @@
         "온라인쇼핑"
       ],
       "original_url": "https://www.wikitree.co.kr/articles/1186219",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "f2c7c075b8147176",
+      "title": "AI 에이전트 8종, 나 대신 일 시켜봤더니…의외의 결과 [스프]",
+      "url": "https://n.news.naver.com/mnews/article/055/0001413077?sid=101",
+      "source": "news.sbs.co.kr",
+      "summary": "연구진은 네 개의 가상 온라인 쇼핑몰을 구축한 뒤, AI 에이전트에게 상품 검색부터 가격 비교, 장바구니 담기, 결제에 이르는 업무를 맡겼습니다. 연구진은 AI가 쇼핑몰을 이용하는 여러 방식을 비교했는데...",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "온라인쇼핑"
+      ],
+      "original_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908606&plink=ORI&cooper=NAVER",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -5443,6 +5463,25 @@
       "api_provider": "NAVER API HUB"
     },
     {
+      "id": "fd43addb585b786a",
+      "title": "'또 300억대 계약 임박?' 모기업 간 자존심 대결로 번진 '광기의 쩐의 전...",
+      "url": "https://m.sports.naver.com/kbaseball/article/425/0000216378",
+      "source": "www.maniareport.com",
+      "summary": "결국 모기업 입장에서는 성적이나 선수의 객관적 가치와 무관하게, 팬심을 달래고 그룹의 위상을 세우기 위해서라도 '없으면 만들어서라도' 300억 원대 프랜차이즈 스타를 세워야 하는 압박에 놓이게 됐다. 현재 300억...",
+      "published_at": "2026-12-24T23:10:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "프랜차이즈"
+      ],
+      "original_url": "https://www.maniareport.com/view.php?ud=20261225065231266991b55a0d56_19",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
       "id": "f207d76063b08ca0",
       "title": "진짜 몰랐다, 알고 보면 외국기업이라는 '유명 커피전문점'",
       "url": "https://www.wikitree.co.kr/articles/1186235",
@@ -5459,25 +5498,6 @@
         "프랜차이즈"
       ],
       "original_url": "https://www.wikitree.co.kr/articles/1186235",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
-      "id": "fd43addb585b786a",
-      "title": "'또 300억대 계약 임박?' 모기업 간 자존심 대결로 번진 '광기의 쩐의 전...",
-      "url": "https://m.sports.naver.com/kbaseball/article/425/0000216378",
-      "source": "www.maniareport.com",
-      "summary": "결국 모기업 입장에서는 성적이나 선수의 객관적 가치와 무관하게, 팬심을 달래고 그룹의 위상을 세우기 위해서라도 '없으면 만들어서라도' 300억 원대 프랜차이즈 스타를 세워야 하는 압박에 놓이게 됐다. 현재 300억...",
-      "published_at": "2026-12-24T23:10:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "프랜차이즈"
-      ],
-      "original_url": "https://www.maniareport.com/view.php?ud=20261225065231266991b55a0d56_19",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -5540,6 +5560,25 @@
       "api_provider": "NAVER API HUB"
     },
     {
+      "id": "2deba575799d7b6a",
+      "title": "백설기에 페퍼로니, 호빵에 내 이름…연말 홈파티에 케이크만 먹나요?",
+      "url": "https://n.news.naver.com/mnews/article/022/0004185825?sid=101",
+      "source": "www.segye.com",
+      "summary": "이마트24 제공 연말을 맞아 유통업계가 홈파티용 디저트 시장 공략에 나섰다. 익숙한 간식에 뜻밖의 재료를 넣거나 여럿이 나눠 먹는 재미를 더한 제품들이 잇따라 등장하고 있다. 25일 업계에 따르면 이마트24가 이달 1...",
+      "published_at": "2026-12-24T23:02:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "유통업계"
+      ],
+      "original_url": "https://www.segye.com/newsView/20261225501501?OutUrl=naver",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
       "id": "af6d0241bd44eab7",
       "title": "편의점선 셰프 요리, 카페선 한 끼…간편식 영역 넓어진다",
       "url": "https://www.sentv.co.kr/article/view/sentv202612240092",
@@ -5561,11 +5600,11 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "2deba575799d7b6a",
-      "title": "백설기에 페퍼로니, 호빵에 내 이름…연말 홈파티에 케이크만 먹나요?",
-      "url": "https://n.news.naver.com/mnews/article/022/0004185825?sid=101",
-      "source": "www.segye.com",
-      "summary": "이마트24 제공 연말을 맞아 유통업계가 홈파티용 디저트 시장 공략에 나섰다. 익숙한 간식에 뜻밖의 재료를 넣거나 여럿이 나눠 먹는 재미를 더한 제품들이 잇따라 등장하고 있다. 25일 업계에 따르면 이마트24가 이달 1...",
+      "id": "7df07a2310af1cd6",
+      "title": "고소득층 백화점 매출은 급증세, 할인점은 역성장…“소비 양극화 고착...",
+      "url": "https://n.news.naver.com/mnews/article/028/0002838509?sid=101",
+      "source": "www.hani.co.kr",
+      "summary": "서비스업동향조사를 보면, 소매 업태별로 올들어 1~10월 누적 판매액 증가율(전년 동기 대비)은 백화점 10.7%, 편의점 2.8%, 면세점 2.4%를 보인 반면, 할인점(대형마트 포함)은 역성장(-6.1%)했다. 내수 회복세가 백화점...",
       "published_at": "2026-12-24T23:02:00+00:00",
       "timestamp_basis": "네이버에 제공된 시각",
       "section": "",
@@ -5573,9 +5612,9 @@
       "is_exclusive": false,
       "importance": "관심",
       "matched_keywords": [
-        "유통업계"
+        "대형마트"
       ],
-      "original_url": "https://www.segye.com/newsView/20261225501501?OutUrl=naver",
+      "original_url": "https://www.hani.co.kr/arti/economy/finance/1293638.html",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -5595,25 +5634,6 @@
         "대형마트"
       ],
       "original_url": "https://www.newsway.co.kr/news/view?ud=2026122411352185020",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
-      "id": "7df07a2310af1cd6",
-      "title": "고소득층 백화점 매출은 급증세, 할인점은 역성장…“소비 양극화 고착...",
-      "url": "https://n.news.naver.com/mnews/article/028/0002838509?sid=101",
-      "source": "www.hani.co.kr",
-      "summary": "서비스업동향조사를 보면, 소매 업태별로 올들어 1~10월 누적 판매액 증가율(전년 동기 대비)은 백화점 10.7%, 편의점 2.8%, 면세점 2.4%를 보인 반면, 할인점(대형마트 포함)은 역성장(-6.1%)했다. 내수 회복세가 백화점...",
-      "published_at": "2026-12-24T23:02:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "대형마트"
-      ],
-      "original_url": "https://www.hani.co.kr/arti/economy/finance/1293638.html",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -5656,11 +5676,11 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "fc3363615c00d54b",
-      "title": "순금 케이크에서 하이볼까지…크리스마스 식탁의 '연말 공식'",
-      "url": "https://www.youthdaily.co.kr/news/article.html?no=231572",
-      "source": "www.youthdaily.co.kr",
-      "summary": "유통업계 한 관계자는 \"크리스마스에는 가족이나 친구와 한 끼를 준비하면서 메인 요리부터 디저트, 음료까지 함께 고르는 경우가 많다\"라며 \"외식업체는 여럿이 즐길 수 있는 시즌 메뉴를 내놓고, 식음료 업체는...",
+      "id": "20f6d3c19eb01f05",
+      "title": "[르포] 유니클로부터 샤넬까지 일본이 더 싸다 … 엔저에 국경 넘는 한...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450071.html",
+      "source": "biz.newdaily.co.kr",
+      "summary": "이은희 인하대 소비자학과 교수는 \"가격과 상품 다양성 등에서 국내 유통업계의 경쟁력이 떨어지면서 소비자들이 가까운 일본에서 물건을 구매하는 것\"이라며 \"특히 일본에서 많이 구매하는 품목은 국내 매출이...",
       "published_at": "2026-12-24T23:00:00+00:00",
       "timestamp_basis": "네이버에 제공된 시각",
       "section": "",
@@ -5668,11 +5688,9 @@
       "is_exclusive": false,
       "importance": "관심",
       "matched_keywords": [
-        "[단독] 유통",
-        "외식업계",
         "유통업계"
       ],
-      "original_url": "https://www.youthdaily.co.kr/news/article.html?no=231572",
+      "original_url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450071.html",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -5697,25 +5715,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "20f6d3c19eb01f05",
-      "title": "[르포] 유니클로부터 샤넬까지 일본이 더 싸다 … 엔저에 국경 넘는 한...",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450071.html",
-      "source": "biz.newdaily.co.kr",
-      "summary": "이은희 인하대 소비자학과 교수는 \"가격과 상품 다양성 등에서 국내 유통업계의 경쟁력이 떨어지면서 소비자들이 가까운 일본에서 물건을 구매하는 것\"이라며 \"특히 일본에서 많이 구매하는 품목은 국내 매출이...",
-      "published_at": "2026-12-24T23:00:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "유통업계"
-      ],
-      "original_url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450071.html",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "4bde547c22f53f7e",
       "title": "신세계 강남 4조 시대...롯데 잠실·본점, 상위권 판도 흔들까",
       "url": "http://www.popcornnews.net/news/articleView.html?idxno=145072",
@@ -5731,6 +5730,27 @@
         "유통업계"
       ],
       "original_url": "http://www.popcornnews.net/news/articleView.html?idxno=145072",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "fc3363615c00d54b",
+      "title": "순금 케이크에서 하이볼까지…크리스마스 식탁의 '연말 공식'",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=231572",
+      "source": "www.youthdaily.co.kr",
+      "summary": "유통업계 한 관계자는 \"크리스마스에는 가족이나 친구와 한 끼를 준비하면서 메인 요리부터 디저트, 음료까지 함께 고르는 경우가 많다\"라며 \"외식업체는 여럿이 즐길 수 있는 시즌 메뉴를 내놓고, 식음료 업체는...",
+      "published_at": "2026-12-24T23:00:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "[단독] 유통",
+        "외식업계",
+        "유통업계"
+      ],
+      "original_url": "https://www.youthdaily.co.kr/news/article.html?no=231572",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -5852,25 +5872,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "d0a3b3d20503cfbf",
-      "title": "주류 침체 장기화에…온라인 접점 넓히는 전통주업체들",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004144",
-      "source": "it.chosun.com",
-      "summary": "업체들이 온라인에서 활로를 찾고 있다. 택배 판매가 허용되는 전통주는 온라인몰의 할인·증정 행사로... 네이버플러스 스토어는 이달 31일까지 연말 전통주 월별 기획전과 쇼핑라이브를 운영하며 연말 수요 공략에...",
-      "published_at": "2026-12-24T23:00:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "온라인쇼핑"
-      ],
-      "original_url": "https://it.chosun.com/news/articleView.html?idxno=3000000004144",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "60d40c5d5cbc02ed",
       "title": "“1년간 월세 안 받겠다”…반도체 기대에도 상권 침체 가속화",
       "url": "https://n.news.naver.com/mnews/article/056/0012320245?sid=101",
@@ -5886,6 +5887,25 @@
         "온라인쇼핑"
       ],
       "original_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748216&ref=A",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "d0a3b3d20503cfbf",
+      "title": "주류 침체 장기화에…온라인 접점 넓히는 전통주업체들",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004144",
+      "source": "it.chosun.com",
+      "summary": "업체들이 온라인에서 활로를 찾고 있다. 택배 판매가 허용되는 전통주는 온라인몰의 할인·증정 행사로... 네이버플러스 스토어는 이달 31일까지 연말 전통주 월별 기획전과 쇼핑라이브를 운영하며 연말 수요 공략에...",
+      "published_at": "2026-12-24T23:00:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "온라인쇼핑"
+      ],
+      "original_url": "https://it.chosun.com/news/articleView.html?idxno=3000000004144",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -6391,25 +6411,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "08a90ad8cbdab3e2",
-      "title": "[인형뽑기의 민낯④] '따로 노는' 규제… 책임은 누구의 몫?",
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733417",
-      "source": "www.the-biz.co.kr",
-      "summary": "동시에 경품의 유통 과정과 품질, 정품 여부를 둘러싼 문제가 심각한 사회 이슈로 떠올랐다. 소비자는 원하는... 한다\"며 \"정부도 소비자 보호를 위해 경품 정보 공개와 불공정 영업행위에 대한 관리·감독을 강화해야 한다...",
-      "published_at": "2026-12-24T22:00:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "주요",
-      "matched_keywords": [
-        "정부 유통 규제"
-      ],
-      "original_url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733417",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "ad5a5aeac2654034",
       "title": "[디지털자산법의 역설⑤] 9년 만에 열리는 ICO…‘법인’에 가둔 탈중앙...",
       "url": "https://n.news.naver.com/mnews/article/119/0003170630?sid=101",
@@ -6425,6 +6426,25 @@
         "정부 유통 규제"
       ],
       "original_url": "https://www.dailian.co.kr/news/view/1731168/?sc=Naver",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "08a90ad8cbdab3e2",
+      "title": "[인형뽑기의 민낯④] '따로 노는' 규제… 책임은 누구의 몫?",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733417",
+      "source": "www.the-biz.co.kr",
+      "summary": "동시에 경품의 유통 과정과 품질, 정품 여부를 둘러싼 문제가 심각한 사회 이슈로 떠올랐다. 소비자는 원하는... 한다\"며 \"정부도 소비자 보호를 위해 경품 정보 공개와 불공정 영업행위에 대한 관리·감독을 강화해야 한다...",
+      "published_at": "2026-12-24T22:00:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "주요",
+      "matched_keywords": [
+        "정부 유통 규제"
+      ],
+      "original_url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733417",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -6859,25 +6879,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "ae01db6e46344fbc",
-      "title": "CJ올리브영, 연말 기획전 상품 주문액 23% 증가…'선물하기'는 44%↑",
-      "url": "http://www.kdfnews.com/news/articleView.html?idxno=192744",
-      "source": "www.kdfnews.com",
-      "summary": "한편, 올리브영을 비롯해 네이버, 카카오 등 국내 유통·플랫폼 업계의 모바일 선물 서비스는 메신저 기반 범용 플랫폼에서 출발해, 최근에는 자사 앱·물류·픽업 연계를 통한 버티컬 커머스형과 외식·배달 플랫폼 간...",
-      "published_at": "2026-12-24T21:00:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "외식업계"
-      ],
-      "original_url": "http://www.kdfnews.com/news/articleView.html?idxno=192744",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "7b23947d248346fe",
       "title": "[단독]\"없어서 못 먹어\" 사람들 줄 세우더니...트렌드 전쟁 승자는 두쫀...",
       "url": "https://n.news.naver.com/mnews/article/008/0005460200?sid=101",
@@ -6893,6 +6894,25 @@
         "외식업계"
       ],
       "original_url": "https://www.mt.co.kr/living/2026/12/25/2026122114124726668",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "ae01db6e46344fbc",
+      "title": "CJ올리브영, 연말 기획전 상품 주문액 23% 증가…'선물하기'는 44%↑",
+      "url": "http://www.kdfnews.com/news/articleView.html?idxno=192744",
+      "source": "www.kdfnews.com",
+      "summary": "한편, 올리브영을 비롯해 네이버, 카카오 등 국내 유통·플랫폼 업계의 모바일 선물 서비스는 메신저 기반 범용 플랫폼에서 출발해, 최근에는 자사 앱·물류·픽업 연계를 통한 버티컬 커머스형과 외식·배달 플랫폼 간...",
+      "published_at": "2026-12-24T21:00:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "외식업계"
+      ],
+      "original_url": "http://www.kdfnews.com/news/articleView.html?idxno=192744",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -7183,6 +7203,25 @@
       "cross_border": "글로벌_유통"
     },
     {
+      "id": "12ab4fa4ae868bff",
+      "title": "식품업계, 케이크 넘어 이색 간식으로 연말 특수 겨냥…디저트 제품 다...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517455",
+      "source": "www.pinpointnews.co.kr",
+      "summary": "식품업계가 연말 홈파티를 겨냥해 디저트 제품군을 확대하고 있다. 겨울철 특성을 반영한 시즌 한정 제품부터 기존 간식에 새로운 맛과 식감을 더한 제품까지 소비자 취향에 맞춰 판매 품목을 다양화하는 모습이다. 25일...",
+      "published_at": "2026-12-24T16:00:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "식품업계"
+      ],
+      "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517455",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
       "id": "38b177aa372e8e2e",
       "title": "외식비 부담 줄이는 가정용 미식 제품 주목…연말 홈파티 수요 공략",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517457",
@@ -7199,25 +7238,6 @@
         "외식업계"
       ],
       "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517457",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
-      "id": "12ab4fa4ae868bff",
-      "title": "식품업계, 케이크 넘어 이색 간식으로 연말 특수 겨냥…디저트 제품 다...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517455",
-      "source": "www.pinpointnews.co.kr",
-      "summary": "식품업계가 연말 홈파티를 겨냥해 디저트 제품군을 확대하고 있다. 겨울철 특성을 반영한 시즌 한정 제품부터 기존 간식에 새로운 맛과 식감을 더한 제품까지 소비자 취향에 맞춰 판매 품목을 다양화하는 모습이다. 25일...",
-      "published_at": "2026-12-24T16:00:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "식품업계"
-      ],
-      "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517455",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -7341,25 +7361,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "d2d4e1f6e5f338c4",
-      "title": "은행권 지역신보 연계 소상공인 지원",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088420",
-      "source": "www.newsclaim.co.kr",
-      "summary": "25일 업계에 따르면 우리은행(은행장 정진완)은 더본코리아와 '지역상권 침체 대응 및 지역경제 활성화를... 우리은행은 협약에 따라 더본코리아 지역별 외식산업개발원 교육과정 수료생에게 지역신용보증재단과 연계한...",
-      "published_at": "2026-12-24T15:02:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "외식업계"
-      ],
-      "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088420",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "850352ee0e3de3d6",
       "title": "눈 덮인 파리, 이탈리아 창밖…크리스마스엔 미술관으로",
       "url": "https://www.ajunews.com/view/20261222101141272",
@@ -7375,6 +7376,25 @@
         "외식업계"
       ],
       "original_url": "https://www.ajunews.com/view/20261222101141272",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "d2d4e1f6e5f338c4",
+      "title": "은행권 지역신보 연계 소상공인 지원",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088420",
+      "source": "www.newsclaim.co.kr",
+      "summary": "25일 업계에 따르면 우리은행(은행장 정진완)은 더본코리아와 '지역상권 침체 대응 및 지역경제 활성화를... 우리은행은 협약에 따라 더본코리아 지역별 외식산업개발원 교육과정 수료생에게 지역신용보증재단과 연계한...",
+      "published_at": "2026-12-24T15:02:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "외식업계"
+      ],
+      "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088420",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -8312,25 +8332,6 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "4cb3497c83b4927d",
-      "title": "[KT그룹 역할추적]① 박윤영 내년 MWC 기조연설… 계열사 대표들 사업 재...",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088303",
-      "source": "www.newsclaim.co.kr",
-      "summary": "올해 2월 19일 임원후보추천위원회의 단독 추천을 받았다. 3월 30일 정기주주총회에서 사내이사로... 해외 유통 등에 나섰다. 2700곳 이상의 출판사와 맺은 콘텐츠 공급계약을 바탕으로 전자책과 오디오북...",
-      "published_at": "2026-12-24T09:12:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "[단독] 유통"
-      ],
-      "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088303",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
       "id": "87363634c4a11aab",
       "title": "혈우병 B를 가진 여성, 대서양에 도전하다…프랑스 요트 선수의 이야기",
       "url": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46491",
@@ -8346,6 +8347,25 @@
         "[단독] 유통"
       ],
       "original_url": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46491",
+      "cross_border": "",
+      "api_provider": "NAVER API HUB"
+    },
+    {
+      "id": "4cb3497c83b4927d",
+      "title": "[KT그룹 역할추적]① 박윤영 내년 MWC 기조연설… 계열사 대표들 사업 재...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088303",
+      "source": "www.newsclaim.co.kr",
+      "summary": "올해 2월 19일 임원후보추천위원회의 단독 추천을 받았다. 3월 30일 정기주주총회에서 사내이사로... 해외 유통 등에 나섰다. 2700곳 이상의 출판사와 맺은 콘텐츠 공급계약을 바탕으로 전자책과 오디오북...",
+      "published_at": "2026-12-24T09:12:00+00:00",
+      "timestamp_basis": "네이버에 제공된 시각",
+      "section": "",
+      "category": "검색 API",
+      "is_exclusive": false,
+      "importance": "관심",
+      "matched_keywords": [
+        "[단독] 유통"
+      ],
+      "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088303",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -9400,11 +9420,11 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "b6ece373bcdfcab6",
-      "title": "동원그룹, 박성순 동원로엑스 대표 사장 승진 … 물류사업 경쟁력 강화...",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450266.html",
-      "source": "biz.newdaily.co.kr",
-      "summary": "신규 임원으로 선임된 숀 맥킨지 스타키스트 식품안전·품질실장은 제품 품질과 글로벌 공급망 관리를 맡아... 동원홈푸드는 기존 각자 대표 체제에서 이영상 부사장 단독 대표 체제로 전환했다. 뉴데일리 김보라",
+      "id": "ee08d811c277dcd5",
+      "title": "동원그룹, 2027년 정기 임원 인사… 박성순 동원로엑스 대표 사장 승진",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213940?sid=101",
+      "source": "biz.chosun.com",
+      "summary": "캐스텐 전무는 마즈와 닥터페퍼, 트리라인 치즈 등 현지 식품·음료 기업에서 30여 년간 영업과 재무 업무를... 동원홈푸드는 이영상 부사장 단독 대표 체제로 재편했다. 동원그룹 관계자는 “급변하는 경영 환경에...",
       "published_at": "2026-12-24T07:36:00+00:00",
       "timestamp_basis": "네이버에 제공된 시각",
       "section": "",
@@ -9414,7 +9434,7 @@
       "matched_keywords": [
         "[단독] 식품"
       ],
-      "original_url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450266.html",
+      "original_url": "https://biz.chosun.com/distribution/food/2026/12/24/KRBCDBZRI5CATBNT4I3F6BEDEE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -9438,11 +9458,11 @@
       "api_provider": "NAVER API HUB"
     },
     {
-      "id": "ee08d811c277dcd5",
-      "title": "동원그룹, 2027년 정기 임원 인사… 박성순 동원로엑스 대표 사장 승진",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213940?sid=101",
-      "source": "biz.chosun.com",
-      "summary": "캐스텐 전무는 마즈와 닥터페퍼, 트리라인 치즈 등 현지 식품·음료 기업에서 30여 년간 영업과 재무 업무를... 동원홈푸드는 이영상 부사장 단독 대표 체제로 재편했다. 동원그룹 관계자는 “급변하는 경영 환경에...",
+      "id": "b6ece373bcdfcab6",
+      "title": "동원그룹, 박성순 동원로엑스 대표 사장 승진 … 물류사업 경쟁력 강화...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450266.html",
+      "source": "biz.newdaily.co.kr",
+      "summary": "신규 임원으로 선임된 숀 맥킨지 스타키스트 식품안전·품질실장은 제품 품질과 글로벌 공급망 관리를 맡아... 동원홈푸드는 기존 각자 대표 체제에서 이영상 부사장 단독 대표 체제로 전환했다. 뉴데일리 김보라",
       "published_at": "2026-12-24T07:36:00+00:00",
       "timestamp_basis": "네이버에 제공된 시각",
       "section": "",
@@ -9452,7 +9472,7 @@
       "matched_keywords": [
         "[단독] 식품"
       ],
-      "original_url": "https://biz.chosun.com/distribution/food/2026/12/24/KRBCDBZRI5CATBNT4I3F6BEDEE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "original_url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450266.html",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     },
@@ -9685,25 +9705,6 @@
         "[단독] 유통"
       ],
       "original_url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898255",
-      "cross_border": "",
-      "api_provider": "NAVER API HUB"
-    },
-    {
-      "id": "e1ae24e2383902da",
-      "title": "[더벨]주요 공시(11:00~16:00)",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221522455640108471",
-      "source": "www.thebell.co.kr",
-      "summary": "큐라클, 당뇨병성 황반부종 치료제 CU06 미국 2b상 시험계획 승인 큐라클은 미국 식품의약국(FDA)... 네이블, 조종화 단독대표 체제로 변경 네이블은 양건열·조종화 공동대표이사 체제에서 조종화...",
-      "published_at": "2026-12-24T07:08:00+00:00",
-      "timestamp_basis": "네이버에 제공된 시각",
-      "section": "",
-      "category": "검색 API",
-      "is_exclusive": false,
-      "importance": "관심",
-      "matched_keywords": [
-        "[단독] 식품"
-      ],
-      "original_url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221522455640108471",
       "cross_border": "",
       "api_provider": "NAVER API HUB"
     }
